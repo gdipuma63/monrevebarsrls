@@ -1,0 +1,29 @@
+/* Pagina Dove siamo: azioni immediate e mappa attivata su richiesta. */
+.location-hero address{font-style:normal;color:#f1e4d7;font-size:clamp(1rem,1.35vw,1.15rem)}
+.location-actions{display:flex;flex-wrap:wrap;gap:.75rem;margin-top:.35rem}
+.location-arrival{padding-block:clamp(2.5rem,5vw,4.5rem)}
+.arrival-grid{display:grid;gap:clamp(1.25rem,3vw,2.5rem);margin-bottom:clamp(2rem,4vw,3rem)}
+.arrival-grid>div{border-top:1px solid #b79543;padding-top:1rem;text-align:center;min-width:0}
+.arrival-grid h3{font-size:clamp(1.45rem,2.4vw,1.9rem);color:var(--burgundy);margin-bottom:.5rem}
+.arrival-grid p,.map-header p,.map-placeholder p{color:var(--muted)}
+.location-map{border:1px solid #d6c6b3;background:#fffaf0}
+.map-header{padding:clamp(1rem,3vw,1.6rem);display:flex;flex-direction:column;align-items:flex-start;gap:.6rem;justify-content:space-between}
+.map-header h3{font-size:clamp(1.4rem,2.3vw,1.8rem);color:var(--burgundy);margin-bottom:.25rem}
+.map-header .text-link{color:var(--burgundy);gap:.5rem}
+.map-placeholder{background:#ede2d3;text-align:center;padding:clamp(1.5rem,4vw,3rem) 1rem 1.5rem;display:grid;justify-items:center;gap:.65rem}
+.map-pin{display:block;width:2.4rem;height:2.4rem;border:2px solid #89652b;border-radius:50% 50% 50% 0;transform:rotate(-45deg);position:relative;margin:0 0 .75rem}
+.map-pin::after{content:"";position:absolute;inset:30%;border:2px solid #89652b;border-radius:50%}
+.map-placeholder .map-notice{font-size:.875rem;max-width:38rem}
+.map-controls{padding:1rem;background:#ede2d3;text-align:center}
+.map-frame iframe{display:block;border:0;width:100%;height:clamp(300px,38vw,460px)}
+.location-contact{background:#ede2d3}
+.location-contact .section{padding-block:clamp(2.5rem,5vw,4rem)}
+.location-contact-actions{display:flex;flex-wrap:wrap;justify-content:center;gap:.75rem}
+.location-contact-actions .button{min-width:9rem}
+.location-button-dark{color:var(--ivory);background:var(--burgundy)}
+.location-button-dark:hover{background:#533139}
+.location-button-outline{color:var(--burgundy);border-color:#9c7943}
+.location-button-outline:hover{background:#f8f3e9}
+@media(min-width:40rem){.arrival-grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(min-width:48rem){.map-header{flex-direction:row;align-items:center}}
+@media(max-width:32rem){.location-hero .button,.location-contact-actions .button{width:100%}.map-header{align-items:center;text-align:center}}

@@ -1,5 +1,5 @@
 # Mon Rêve 2.0 – Regole grafiche e tecniche
-Versione 0.3.4 – sperimentale.
+Versione 0.4.0 – sperimentale.
 
 ## Regola d'oro: responsive
 - Approccio mobile-first, griglie fluide e breakpoint dipendenti dal contenuto.
@@ -105,3 +105,13 @@ Versione 0.3.4 – sperimentale.
 - Fascia panoramica 2,5:1, a larghezza fluida e allineata al contenuto; object-fit:cover e object-position:center 72% per valorizzare i prodotti, senza deformazioni.
 - La precedente risorsa fotografica resta disponibile, nessuna eliminazione.
 - Il pulsante Dove siamo conserva il collegamento al sito Google Sites originale in attesa della pagina v0.4.0; la navigazione non viene modificata.
+
+## Revisione 0.4.0 – Dove siamo
+- pages/dove-siamo.html riutilizza common.css, pages.css e il footer comune; css/location.css e js/location.js contengono esclusivamente stili e interazione della nuova pagina.
+- Foto1.jpg originale (679×393) in assets/images/locale/ingresso-panoramica.jpg, mantenuta senza ritaglio.
+- Google Maps: iframe creato solamente all’attivazione del pulsante; alla chiusura rimosso. URL della mappa e del percorso recuperati dal Google Sites originale. Il link esterno resta visibile anche se JavaScript o la mappa non funzionano. Verificare informative e configurazione del sito definitivo separatamente.
+- Telefono, WhatsApp con testo introduttivo e e-mail direttamente accessibili. Il footer mantiene i recapiti e i social comuni.
+- Civico 13 come da sito e footer; il differente civico della scheda Maps è da confermare. Non inseriti orari non verificati.
+- Aggiornati i due pulsanti Dove siamo nel progetto GitHub sperimentale, con apertura in nuova scheda coerente con l’iframe Google Sites; nessuna modifica al menu nativo o al sito pubblicato Google Sites.
+- URL di prova https://gdipuma63.github.io/monrevebarsrls/pages/dove-siamo.html
+- Testare mappa e indicazioni, contatti e layout in desktop/tablet/smartphone e Google Sites.

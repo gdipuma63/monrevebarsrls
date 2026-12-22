@@ -1,5 +1,12 @@
 # Changelog
 
+## 0.4.0 – Nuova pagina Dove siamo
+- Creata pagina responsive con Foto1.jpg originale dell’ingresso, indirizzo, indicazioni stradali, riferimenti a treno e tram, telefono, WhatsApp ed e-mail.
+- Mappa Google Maps originale caricata solo su richiesta, con collegamento esterno utilizzabile anche senza JavaScript.
+- Aggiornati i soli link Dove siamo di Home e Chi siamo verso pages/dove-siamo.html; footer, testi, grafica e navigazione Google Sites invariati.
+- Civico 13 mantenuto come nei recapiti del sito; scheda Maps con civici differenti da confermare. Nessun orario o parcheggio non confermato inserito.
+- Da collaudare mappa, link, layout e incorporamento su Google Sites dopo il deployment.
+
 ## 0.3.4 – Sostituzione fotografia del bancone
 - Utilizzata la fotografia originale IlNostroImpegno.png, già presente nel sito Google Sites, su indicazione dell’utente.
 - Fascia panoramica allineata ai margini dei due blocchi editoriali; ritaglio esclusivamente CSS, concentrato sui prodotti della vetrina.
