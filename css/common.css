@@ -8,6 +8,10 @@
 *,*::before,*::after{box-sizing:border-box}
 html{scroll-behavior:smooth;scroll-padding-top:1rem}
 body{margin:0;color:var(--ink);background:var(--ivory);font-family:var(--sans);line-height:1.55}
+/* Separatore superiore condiviso: resta sotto la navigazione di Google Sites
+   durante lo scorrimento della pagina incorporata. Non intercetta i clic. */
+body::before{content:"";position:fixed;top:0;left:0;right:0;height:1px;background:var(--gold);z-index:20;pointer-events:none}
+@media print{body::before{display:none}}
 main,section,div{min-width:0}
 img,video{display:block;max-width:100%}
 button,a{-webkit-tap-highlight-color:transparent}

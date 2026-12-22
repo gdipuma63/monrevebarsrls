@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.4.5 – Centralizzazione della linea di separazione della navigazione
+- Aggiunta in common.css una linea dorata di 1px fissa in alto, a larghezza intera, su tutte le pagine che caricano il CSS comune.
+- Elemento esclusivamente decorativo, senza JavaScript, senza intercettare i clic e nascosto in stampa; visibile anche in modalità autonoma.
+- Aggiornati i riferimenti al CSS comune in tutte le pagine. Nessuna modifica alla barra nativa di Google Sites, ai contenuti o al footer. Da collaudare lo scorrimento nell’incorporamento reale.
+
 ## 0.4.4 – Compattazione fascia informative del footer
 - Ridotti i margini verticali della fascia finale a .25rem per lato, mantenendo i link con altezza minima 44px.
 - Inserito trattino dorato decorativo tra Privacy Policy e Cookie Policy nel componente comune e nei fallback statici.

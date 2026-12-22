@@ -1,5 +1,5 @@
 # Mon Rêve 2.0 – Regole grafiche e tecniche
-Versione 0.4.4 – sperimentale.
+Versione 0.4.5 – sperimentale.
 
 ## Regola d'oro: responsive
 - Approccio mobile-first, griglie fluide e breakpoint dipendenti dal contenuto.
@@ -138,3 +138,8 @@ Versione 0.4.4 – sperimentale.
 - Il componente comune e i fallback condividono la struttura Privacy Policy - Cookie Policy, con separatore decorativo aria-hidden.
 - Stili centralizzati: padding verticale .25rem per lato, allineamento centrale, distanza .55rem tra elementi, area interattiva minima 44px. Altezza nominale 53px con font radice 16px e testo su una riga.
 - Invariati link, colorazione, focus, assenza di sottolineature e separatori strutturali. Collaudo visivo dopo pubblicazione.
+
+## Revisione 0.4.5 – Separatore sotto la navigazione
+- Regola unica body::before in common.css: linea di 1px in --gold, position:fixed, top:0 e larghezza del viewport, con pointer-events:none. Non duplicare la regola nelle pagine.
+- La linea appartiene alla pagina incorporata, non al menu nativo di Google Sites. È visibile anche nelle pagine autonome; nascosta in stampa.
+- Verificare che resti sotto la barra nativa allo scorrimento, su desktop, tablet e smartphone.
