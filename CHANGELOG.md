@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.5.1 – Evidenziazione della categoria corrente
+- Indice delle proposte: pulsante oro per la sezione corrente, sincronizzato con lo scorrimento manuale, i link interni e l’accesso diretto con anchor.
+- Logica riutilizzabile in js/section-nav.js con aria-current="location"; nessuna riscrittura dell’URL o modifica al normale comportamento dei link.
+- Colori, cornici, contenuti, footer e altre pagine invariati.
+
 ## 0.5.0 – Le nostre proposte
 - Nuova pagina unica con titolo Un sogno di sapori, quattro categorie, indice interno fisso durante lo scorrimento e gallerie fotografiche responsive.
 - Foto originale Menù/Menù1.png utilizzata in apertura; ritaglio solo CSS. Gallerie con risorse già presenti, senza listino o prezzi non confermati.

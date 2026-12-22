@@ -5,6 +5,7 @@
 .proposal-nav{position:sticky;top:1px;z-index:10;background:var(--ivory);border-bottom:1px solid var(--media-frame-antique)}
 .proposal-nav-inner{max-width:var(--content-width);margin:auto;padding:.65rem var(--gutter);display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.35rem}
 .proposal-nav .button{min-height:44px;padding:.45rem .35rem;font-size:clamp(.84rem,1.8vw,1rem);color:var(--burgundy);background:#fffaf0;border-color:var(--media-frame-antique);--interactive-hover-bg:var(--gold);line-height:1.2}
+.proposal-nav .button[aria-current="location"]{background:var(--gold);color:var(--burgundy-dark)}
 .proposal-nav .button:focus-visible{outline-offset:2px}
 .proposal-category{scroll-margin-top:6.5rem}
 .proposal-category:nth-of-type(odd){background:#f0e7dc}

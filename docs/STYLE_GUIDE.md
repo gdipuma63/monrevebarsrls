@@ -161,3 +161,7 @@ Versione 0.4.6 – sperimentale.
 - Anchor stabili: #colazione, #pranzo, #cocktails, #dolci-e-dessert. Indice sticky a 4 colonne su schermi ampi e 2 su schermi piccoli, con margini di scorrimento per evitare che i titoli finiscano sotto l’indice.
 - Catalogo fotografico, non listino. Foto originali conservate; eventuali ritagli sono CSS. Verificare su desktop e smartphone dopo il deployment.
 - Integrazione Google Sites da completare dopo l’approvazione: nuova voce singola Le nostre proposte, nascondere le vecchie voci dalla navigazione senza eliminarle; verificare la destinazione dei link interni dall’iframe.
+
+## Revisione 0.5.1 – Indici di sezione
+- Applicare data-section-nav a un indice di link interni e includere js/section-nav.js per sincronizzare aria-current="location" con la sezione effettivamente visualizzata. La linea di riferimento segue l’altezza dell’indice sticky.
+- La categoria corrente è oro (--gold) con testo bordeaux scuro; nessuna selezione fuori dalle categorie. I link funzionano anche senza JavaScript.
