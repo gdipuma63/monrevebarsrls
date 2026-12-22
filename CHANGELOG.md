@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.4.4 – Compattazione fascia informative del footer
+- Ridotti i margini verticali della fascia finale a .25rem per lato, mantenendo i link con altezza minima 44px.
+- Inserito trattino dorato decorativo tra Privacy Policy e Cookie Policy nel componente comune e nei fallback statici.
+- Conservati i separatori strutturali, i collegamenti, il focus e le animazioni; aggiornato il riferimento a common.css in tutte le pagine.
+
 ## 0.4.3 – Eliminazione sottolineature dei collegamenti
 - Rimossi dal CSS comune le sottolineature dei link del footer e il bordo inferiore dei collegamenti testuali.
 - Tutti i link ereditano la regola comune senza sottolineatura, anche nelle nuove pagine. Conservati effetti hover, focus visibile, divisori strutturali e destinazioni.

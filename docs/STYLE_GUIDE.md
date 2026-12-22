@@ -1,5 +1,5 @@
 # Mon Rêve 2.0 – Regole grafiche e tecniche
-Versione 0.4.3 – sperimentale.
+Versione 0.4.4 – sperimentale.
 
 ## Regola d'oro: responsive
 - Approccio mobile-first, griglie fluide e breakpoint dipendenti dal contenuto.
@@ -133,3 +133,8 @@ Versione 0.4.3 – sperimentale.
 - Tutti i collegamenti usano la regola a{color:inherit;text-decoration:none} in common.css, senza eccezioni locali. Non aggiungere sottolineature né bordi inferiori decorativi ai link nelle nuove pagine.
 - Conservare le animazioni, i cambi cromatici al passaggio del mouse, il focus visibile da tastiera e i divisori strutturali.
 - Ricollaudare la resa visiva dopo la pubblicazione.
+
+## Revisione 0.4.4 – Fascia informative compatta
+- Il componente comune e i fallback condividono la struttura Privacy Policy - Cookie Policy, con separatore decorativo aria-hidden.
+- Stili centralizzati: padding verticale .25rem per lato, allineamento centrale, distanza .55rem tra elementi, area interattiva minima 44px. Altezza nominale 53px con font radice 16px e testo su una riga.
+- Invariati link, colorazione, focus, assenza di sottolineature e separatori strutturali. Collaudo visivo dopo pubblicazione.
