@@ -1,5 +1,5 @@
 # Mon Rêve 2.0 – Regole grafiche e tecniche
-Versione 0.2.3 – sperimentale.
+Versione 0.2.4 – sperimentale.
 
 ## Regola d'oro: responsive
 - Approccio mobile-first, griglie fluide e breakpoint dipendenti dal contenuto.
@@ -28,3 +28,6 @@ Versione 0.2.3 – sperimentale.
 - Con JavaScript disattivato, il logo autonomo rimane visibile come fallback.
 - Il pulsante di controllo video è in una fascia sotto il filmato, senza coprire il contenuto del video.
 - Verificare che il footer originale sia presente prima di decidere se occorra un footer HTML condiviso. Verificare i collegamenti alle sottopagine quando accessibili; il sito Google Sites può essere non pubblico durante il collaudo.
+
+## Revisione 0.2.4
+- Il controllo riproduzione/pausa torna in sovrapposizione nell’angolo superiore destro del filmato, senza alterarne l’altezza. Area di interazione minima 44 px.

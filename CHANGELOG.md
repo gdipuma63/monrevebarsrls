@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.2.4 – Controllo video sovrapposto
+- Pulsante riproduzione/pausa sovrapposto in alto a destra, senza fascia aggiuntiva e distante dal logo in basso a destra.
+- Conservate le modalità autonoma e incorporata della 0.2.3 e tutte le altre impostazioni.
+- Da ricollaudare in anteprima su desktop e mobile.
+
 ## 0.2.3 – Ottimizzazione integrazione Google Sites
 - Logo introduttivo nascosto automaticamente in iframe; mantenuto nella homepage autonoma. Modalità incorporata attivabile anche con ?embed=1.
 - Spazi verticali più compatti nell’introduzione incorporata su smartphone.
