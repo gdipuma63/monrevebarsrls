@@ -1,0 +1,3 @@
+/* Regole responsive condivise. */
+@media (max-width:480px) { .test { padding:1.25rem; } }
+@media (prefers-reduced-motion:reduce) { *, *::before, *::after { animation-duration:0.01ms !important; transition-duration:0.01ms !important; } }
