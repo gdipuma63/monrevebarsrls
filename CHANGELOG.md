@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.3.2 – Recupero dei contenuti originali di Chi siamo
+- Introduzione concordata con l’utente; recuperate storia (2015 e 2017), descrizione degli ambienti, missione, proposte e impegno dal sito Google Sites originale del 22/12/2026.
+- Nuova sezione storia e due blocchi editoriali per proposte e impegno; mantenute fotografie e griglia della 0.3.1.
+- Home, footer, risorse e destinazioni dei collegamenti invariati; collaudo grafico da effettuare.
+
 ## 0.3.1 – Fotografie del locale e allineamento galleria
 - Utilizzata Foto4.jpg dalla cartella originale Foto per gif locale come immagine introduttiva, rispettandone le proporzioni.
 - Utilizzata Foto3.jpg per il dehors; conservate le fotografie di saletta e libreria.

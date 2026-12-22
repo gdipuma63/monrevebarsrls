@@ -38,3 +38,21 @@
 }
 @media(min-width:80rem){.wide-break{display:block}}
 @media(max-width:23rem){.page-visit .button{width:100%}}
+
+/* Storia e contenuti editoriali di Chi siamo. */
+.about-history{padding-block:clamp(2.5rem,5vw,4.5rem)}
+.history-milestones{list-style:none;padding:0;margin:0 auto;max-width:65rem;display:grid;gap:clamp(1.75rem,4vw,4rem)}
+.history-milestones li{border-top:1px solid #b79543;padding-top:1.15rem;min-width:0}
+.history-milestones time{display:block;color:#765127;font:clamp(2.2rem,4vw,3.8rem)/1.1 var(--serif);margin-bottom:.75rem}
+.history-milestones h3{color:var(--burgundy);font-size:clamp(1.35rem,2.4vw,1.9rem);margin-bottom:.7rem}
+.history-milestones p,.about-values p{color:var(--muted)}
+.about-history+.about-intro{padding-top:0}
+.about-space .section-heading>p:not(.eyebrow){max-width:52rem}
+.about-values{padding-block:clamp(2.5rem,5vw,4.5rem)}
+.about-values-grid{display:grid;gap:clamp(1.75rem,4vw,4rem)}
+.about-values-grid>div{min-width:0;display:flex;flex-direction:column;align-items:flex-start;gap:.9rem}
+.about-values h2{color:var(--burgundy);font-size:clamp(2rem,3.5vw,3rem)}
+.about-values .text-link{color:var(--burgundy)}
+@media(min-width:48rem){
+ .history-milestones,.about-values-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+}

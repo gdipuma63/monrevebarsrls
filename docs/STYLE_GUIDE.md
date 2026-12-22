@@ -1,5 +1,5 @@
 # Mon Rêve 2.0 – Regole grafiche e tecniche
-Versione 0.3.1 – sperimentale.
+Versione 0.3.2 – sperimentale.
 
 ## Regola d'oro: responsive
 - Approccio mobile-first, griglie fluide e breakpoint dipendenti dal contenuto.
@@ -86,3 +86,10 @@ Versione 0.3.1 – sperimentale.
 - Le tre schede utilizzano un contenitore quadrato .photo-grid-media con immagine assoluta, object-fit:cover e didascalia successiva: il rapporto del contenitore è indipendente dalle dimensioni intrinseche delle foto.
 - Foto1.jpg resta disponibile nella raccolta originale per la futura pagina Dove siamo. Nessuna risorsa precedente rimossa.
 - Verificare nuovamente il ritaglio e la resa grafica sui diversi viewport.
+
+## Revisione 0.3.2 – Contenuti originali
+- Consultata la pagina pubblicata https://sites.google.com/view/monrevebarsrls/chi-siamo in data 22/12/2026. Rielaborati tutti i cinque nuclei: locale (bistrot francesi), missione, proposte, storia (2015, 2017) e impegno.
+- Le date sono tratte dal sito originale, non da una verifica indipendente. La nuova descrizione introduttiva è concordata con l’utente.
+- La griglia della storia e dei contenuti editoriali è a una colonna sotto 48rem, due da 48rem.
+- Homepage e footer invariati. Nessun aggiornamento del sito Google Sites originale eseguito.
+- Analisi preliminare delle altre pagine pubblicate: Dove siamo contiene mappa incorporata del Mon Rêve e invito a contattare il locale su WhatsApp. Le quattro pagine Colazione, Pranzo, Cocktails, Dolci e Dessert mostrano banner, titolo e footer, senza un elenco di prodotti visibile. Valutare pagina Menù unica con sezioni ancorate; non modificare navigazione prima dell’approvazione.
