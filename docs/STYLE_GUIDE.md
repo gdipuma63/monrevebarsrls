@@ -1,5 +1,5 @@
 # Mon Rêve 2.0 – Regole grafiche e tecniche
-Versione 0.2.12 – sperimentale.
+Versione 0.2.13 – sperimentale.
 
 ## Regola d'oro: responsive
 - Approccio mobile-first, griglie fluide e breakpoint dipendenti dal contenuto.
@@ -68,3 +68,7 @@ Versione 0.2.12 – sperimentale.
 
 ## Revisione 0.2.12 – Icona geografica
 - Il pulsante Dove siamo utilizza il pittogramma mappamondo .icon-globe nel CSS comune, decorativo e in currentColor.
+
+## Revisione 0.2.13 – Centratura footer
+- Smartphone e tablet sotto 64rem: logo sopra il nome del locale e testi del blocco marchio centrati. Da 64rem rimane la disposizione orizzontale desktop.
+- Invariati i breakpoint della griglia, il footer contestuale e gli altri blocchi.

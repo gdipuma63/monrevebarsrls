@@ -75,6 +75,11 @@ body[data-page="home"] .footer-other-only{display:none}
 .footer-bottom{border-top:1px solid #d4af3755;width:100%;padding:.55rem var(--gutter) clamp(1.5rem,3vw,2rem);font-size:.875rem}
 .footer-business{display:grid;gap:.2rem;margin-top:.25rem;font-size:.875rem;overflow-wrap:anywhere}
 .footer-policies{display:flex;justify-content:center;flex-wrap:wrap;gap:0 1.2rem;text-align:center}
+/* Footer compatto: marchio centrato sui dispositivi non desktop. */
+@media(max-width:63.999rem){
+ .footer-brand{flex-direction:column;align-items:center;text-align:center;gap:.65rem}
+ .footer-brand>div{max-width:100%}
+}
 @media(min-width:48rem){
  .footer-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:2rem}
  .footer-social{grid-column:1/-1}

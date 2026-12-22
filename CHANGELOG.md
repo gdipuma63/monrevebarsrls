@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.2.13 – Centratura marchio nel footer mobile e tablet
+- Sotto 64rem il blocco del marchio dispone il logo sopra il nome e centra tutti i testi.
+- Conservati i layout delle griglie, i contatti, WhatsApp, le informative e la disposizione desktop.
+
 ## 0.2.12 – Icona mappamondo
 - Sostituita la freccia del pulsante Dove siamo con un mappamondo monocromatico CSS, senza modificare il collegamento.
 - Incluse le modifiche della 0.2.11.
