@@ -11,7 +11,9 @@
     {key:'dove-siamo', label:'Dove siamo'}
   ]);
   const params = new URLSearchParams(window.location.search);
-  const embedded = window.self !== window.top || params.get('embed') === '1';
+  const inFrame = window.self !== window.top;
+  const embedded = inFrame || params.get('embed') === '1';
+  const fromSites = params.get('from') === 'sites';
   const officialHome = siteBase.replace(/\/$/, '');
 
   // Eseguito in head prima dei CSS: niente duplicazione del menu nell'iframe.
@@ -20,6 +22,26 @@
 
   function officialDestination(page) {
     return page.key === 'home' ? officialHome : new URL(page.key, siteBase).href;
+  }
+
+  function plainClick(event) {
+    return !event.defaultPrevented && event.button === 0 &&
+      !event.ctrlKey && !event.metaKey && !event.shiftKey && !event.altKey;
+  }
+
+  // Solo un ritorno volontario alla Home dalla scheda di categoria.
+  // Non si tenta mai di chiudere la scheda Google Sites originaria.
+  function enableReturnHome(link) {
+    if (!fromSites || document.body.dataset.page !== 'proposte') return;
+    link.addEventListener('click', event => {
+      if (!plainClick(event)) return;
+      event.preventDefault();
+      try { window.close(); } catch (_) { /* browser: chiusura non consentita */ }
+      // Se la scheda è ancora viva, il normale link resta la destinazione.
+      window.setTimeout(() => {
+        if (!window.closed) window.location.assign(officialHome);
+      }, 150);
+    });
   }
 
   function createHeader(header) {
@@ -36,6 +58,7 @@
     const brand = el('a','standalone-brand');
     brand.href = officialDestination(pages[0]);
     brand.setAttribute('aria-label','Mon Rêve Bar – Home del sito ufficiale');
+    enableReturnHome(brand);
     const logo = el('img');
     logo.src = new URL('assets/images/logo/logo-trasparente.png',root).href;
     logo.alt = '';
@@ -57,7 +80,10 @@
     pages.forEach(page => {
       const link = el('a',null,page.label);
       link.href = officialDestination(page);
-      if(page.key === 'home') link.setAttribute('aria-label','Home del sito ufficiale');
+      if(page.key === 'home') {
+        link.setAttribute('aria-label','Home del sito ufficiale');
+        enableReturnHome(link);
+      }
       if (page.key === current) link.setAttribute('aria-current','page');
       nav.append(link);
     });
@@ -91,6 +117,17 @@
       // e il frammento di destinazione; ogni altro link porta al sito ufficiale.
       if (!link.hasAttribute('data-site-section')) {
         link.setAttribute('href',officialDestination(page));
+      } else if (inFrame && document.body.dataset.page === 'home') {
+        // Il marker è applicato soltanto al clic ordinario sull'immagine:
+        // copia link, clic modificati e accesso diretto conservano l'href base.
+        link.addEventListener('click',event => {
+          if (!plainClick(event)) return;
+          const original = link.getAttribute('href');
+          const url = new URL(original,window.location.href);
+          url.searchParams.set('from','sites');
+          link.setAttribute('href',url.href);
+          window.setTimeout(() => link.setAttribute('href',original),0);
+        });
       }
       if (embedded) {
         // Il sandbox di Google Sites non consente la navigazione _top.

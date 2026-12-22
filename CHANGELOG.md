@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.5.5 – Ritorno sperimentale alla scheda Home
+- Dai quattro riquadri Home incorporati in Google Sites, un clic ordinario apre la categoria GitHub con il parametro contestuale ?from=sites prima dell’anchor.
+- Nella pagina autonoma delle proposte con quel parametro, Home e logo tentano di chiudere soltanto la scheda delle proposte. Se rimane aperta, dopo 150 ms naviga verso la Home ufficiale nella stessa scheda.
+- L’accesso diretto ordinario, i clic modificati, gli altri link e le categorie mantengono il comportamento della v0.5.4. Nessuna modifica al sandbox, accesso all’opener, cookie o storage.
+- La chiusura è sperimentale e dipende dal browser. La scheda originale non viene controllata né modificata: deve essere ancora aperta e sulla Home affinché il ritorno sia quello atteso. Verificare su desktop e smartphone; la v0.5.4 rimane il riferimento stabile.
+
 ## 0.5.4 – Navigazione verso il sito ufficiale
 - Pacchetto cumulativo con v0.5.3, installabile dalla v0.5.2 o v0.5.3.
 - Google Sites è il sito ufficiale: logo, Home, Chi siamo, Le nostre proposte e Dove siamo nella barra autonoma puntano ai rispettivi percorsi Google Sites nella stessa scheda.
