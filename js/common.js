@@ -31,3 +31,31 @@ if ('IntersectionObserver' in window && !matchMedia('(prefers-reduced-motion: re
   }, { threshold: 0.15 });
   document.querySelectorAll('.section-heading').forEach((heading) => observer.observe(heading));
 }
+
+// Footer centralizzato: risolvi i percorsi a partire dallo script, anche nelle sottopagine.
+// Il markup statico rimane disponibile se JavaScript o la richiesta non funzionano.
+(() => {
+  const footer = document.querySelector('[data-site-footer]');
+  const source = document.currentScript?.src;
+  if (!footer || !source) return;
+  const url = new URL('../components/footer.html', source);
+  fetch(url, { cache: 'no-cache', mode: 'same-origin' })
+    .then(response => {
+      if (!response.ok) throw new Error('Footer non disponibile');
+      return response.text();
+    })
+    .then(html => {
+      const template = document.createElement('template');
+      template.innerHTML = html;
+      const content = template.content;
+      if (!content.querySelector('.footer-inner') || !content.querySelector('.footer-bottom')) {
+        throw new Error('Componente footer non valido');
+      }
+      content.querySelectorAll('img[src]').forEach(image => {
+        image.setAttribute('src', new URL(image.getAttribute('src'), url).href);
+      });
+      // Non sostituire i link mentre l'utente li sta già navigando.
+      if (!footer.contains(document.activeElement)) footer.replaceChildren(content);
+    })
+    .catch(() => { /* Rimane il footer statico con i recapiti e le informative. */ });
+})();

@@ -1,5 +1,5 @@
 # Mon Rêve 2.0 – Regole grafiche e tecniche
-Versione 0.2.4 – sperimentale.
+Versione 0.2.5 – sperimentale.
 
 ## Regola d'oro: responsive
 - Approccio mobile-first, griglie fluide e breakpoint dipendenti dal contenuto.
@@ -31,3 +31,10 @@ Versione 0.2.4 – sperimentale.
 
 ## Revisione 0.2.4
 - Il controllo riproduzione/pausa torna in sovrapposizione nell’angolo superiore destro del filmato, senza alterarne l’altezza. Area di interazione minima 44 px.
+
+## Revisione 0.2.5 – Footer comune
+- Fonte unica per il footer dinamico: components/footer.html. Lo stile risiede in css/common.css.
+- In ciascuna nuova pagina usare un elemento footer con classe site-footer e attributo data-site-footer, fuori da main, e includere common.js con defer. Il caricamento risolve i percorsi a partire dall’URL di common.js.
+- Conservare una copia statica del componente nelle pagine come fallback, con percorsi relativi alla pagina; aggiornarla nei successivi rilasci se cambiano i recapiti o le informative.
+- Collegamenti alle informative Iubenda forniti dall’utente; nessuna integrazione di script Iubenda in questa revisione. Validare dati societari e informative rispetto al sito definitivo prima del rilascio.
+- Da collaudare: footer completo in Google Sites su computer/tablet/smartphone, link, telefono e posta.
