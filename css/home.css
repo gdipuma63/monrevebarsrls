@@ -8,7 +8,7 @@
 .hero .button{margin-top:.3rem}
 .hero-media{position:relative;min-width:0;min-height:0;background:#23191b}
 .hero-media video{width:100%;height:auto;aspect-ratio:16/9;object-fit:contain}
-.video-toggle{position:absolute;bottom:.85rem;right:.85rem;max-width:calc(100% - 1.7rem);padding:.6rem .9rem;min-height:44px;border:1px solid rgba(255,255,255,.5);background:#22151ce6;color:white;font-size:.85rem}
+.video-toggle{display:block;margin:.4rem .85rem .5rem auto;max-width:calc(100% - 1.7rem);padding:.6rem .9rem;min-height:44px;border:1px solid rgba(255,255,255,.5);background:#22151ce6;color:white;font-size:.85rem}
 .menu-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(.65rem,2vw,1.25rem)}
 .menu-card{display:flex;flex-direction:column;overflow:hidden;background:#fffaf0;border:1px solid #e3d6c9;transition:transform .25s,box-shadow .25s}
 .menu-card-media{position:relative;flex:none;overflow:hidden;aspect-ratio:4/4.6}.menu-card img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center;transition:transform .3s}
@@ -47,4 +47,11 @@
 @media(prefers-reduced-motion:no-preference){
  .section-heading.is-entering{animation:subtle-entry .45s ease-out both}
  @keyframes subtle-entry{from{opacity:.5;transform:translateY(7px)}to{opacity:1;transform:translateY(0)}}
+}
+
+/* In Google Sites il marchio è già presente nella navigazione nativa.
+   La versione autonoma conserva il logo e le spaziature originali. */
+.is-embedded .brand-mark{display:none}
+@media(max-width:47.999rem){
+ .is-embedded .hero-copy{padding-block:clamp(1.25rem,4vw,2rem);gap:.7rem}
 }

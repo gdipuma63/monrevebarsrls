@@ -1,5 +1,12 @@
 # Changelog
 
+## 0.2.3 – Ottimizzazione integrazione Google Sites
+- Logo introduttivo nascosto automaticamente in iframe; mantenuto nella homepage autonoma. Modalità incorporata attivabile anche con ?embed=1.
+- Spazi verticali più compatti nell’introduzione incorporata su smartphone.
+- Comando riproduci/pausa sotto il filmato, senza sovrapposizioni al logo o all’immagine; video invariato.
+- Nessuna modifica alle fotografie, alle destinazioni dei link o alle altre pagine.
+- Da verificare in anteprima Google Sites: responsive, controlli video, navigazione e footer nativo.
+
 ## 0.2.2 – Correzione fotografia Pranzo
 - Utilizzata la fotografia originale Pranzo/Pranzo3.png, ottimizzata WebP senza deformazione.
 - Eliminato l’ingrandimento specifico della foto Pranzo; tutte le schede utilizzano un contenitore a proporzioni fisse e object-fit: cover.

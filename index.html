@@ -7,9 +7,15 @@
   <meta name="theme-color" content="#361f25">
   <title>Mon Rêve — Il piacere di fermarsi</title>
   <meta name="description" content="Mon Rêve, un caffè a Palermo di fronte alla stazione Notarbartolo. Colazione, pranzo, cocktails e dolci.">
+  <script>
+    // Rilevamento iframe senza accesso al documento contenitore (anche cross-origin).
+    if (window.self !== window.top || new URLSearchParams(location.search).get('embed') === '1') {
+      document.documentElement.classList.add('is-embedded');
+    }
+  </script>
   <link rel="icon" href="assets/images/logo/logo-principale.png">
   <link rel="stylesheet" href="css/common.css?v=0.2.1">
-  <link rel="stylesheet" href="css/home.css?v=0.2.2">
+  <link rel="stylesheet" href="css/home.css?v=0.2.3">
   <link rel="stylesheet" href="css/responsive.css?v=0.2.1">
   <script src="js/common.js?v=0.2.1" defer></script>
 </head>
