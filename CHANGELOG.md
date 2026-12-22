@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.3.1 – Fotografie del locale e allineamento galleria
+- Utilizzata Foto4.jpg dalla cartella originale Foto per gif locale come immagine introduttiva, rispettandone le proporzioni.
+- Utilizzata Foto3.jpg per il dehors; conservate le fotografie di saletta e libreria.
+- Tutte le immagini della galleria occupano riquadri quadrati uniformi con ritaglio proporzionale; didascalie allineate nella griglia.
+- Home, footer, collegamenti e testi invariati.
+
 ## 0.3.0 – Avvio pagine interne: Chi siamo
 - Home 0.2.13 consolidata come riferimento grafico; nessuna modifica al suo HTML, CSS, JS o asset.
 - Aggiunta pages/chi-siamo.html con testi proposti, foto originali già presenti nel progetto, footer condiviso completo e CSS dedicato riutilizzabile.

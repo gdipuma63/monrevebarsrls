@@ -1,5 +1,5 @@
 # Mon Rêve 2.0 – Regole grafiche e tecniche
-Versione 0.3.0 – sperimentale.
+Versione 0.3.1 – sperimentale.
 
 ## Regola d'oro: responsive
 - Approccio mobile-first, griglie fluide e breakpoint dipendenti dal contenuto.
@@ -79,3 +79,10 @@ Versione 0.3.0 – sperimentale.
 - Prima pagina: pages/chi-siamo.html. Testi editoriali proposti, in attesa di confronto con i contenuti originali; nessun dato storico, prezzo od orario aggiunto.
 - URL di prova: https://gdipuma63.github.io/monrevebarsrls/pages/chi-siamo.html
 - Integrare in Google Sites come pagina di prova separata, non sostituire la pagina originaria fino ad approvazione; mantenere i link Home esistenti sino alla migrazione.
+
+## Revisione 0.3.1 – Fotografie e galleria
+- L'introduzione di Chi siamo usa Foto4.jpg originale (panoramica-interno.jpg) a proporzioni native 679×393.
+- La scheda dehors usa Foto3.jpg originale (dehors-panoramica.jpg).
+- Le tre schede utilizzano un contenitore quadrato .photo-grid-media con immagine assoluta, object-fit:cover e didascalia successiva: il rapporto del contenitore è indipendente dalle dimensioni intrinseche delle foto.
+- Foto1.jpg resta disponibile nella raccolta originale per la futura pagina Dove siamo. Nessuna risorsa precedente rimossa.
+- Verificare nuovamente il ritaglio e la resa grafica sui diversi viewport.
