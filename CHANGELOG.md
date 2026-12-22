@@ -1,5 +1,12 @@
 # Changelog
 
+## 0.2.5 – Footer comune
+- Componente HTML centralizzato in components/footer.html, caricato da common.js con percorsi indipendenti dalla sottopagina.
+- Footer compatto e responsive, con logo originale, recapiti, dati fiscali e social del vecchio sito.
+- Ripristinati i collegamenti Iubenda Privacy Policy e Cookie Policy forniti dal titolare del progetto.
+- Copia statica di sicurezza per il caso di caricamento non riuscito o JavaScript disattivato.
+- Nessuna modifica alla grafica della Home v0.2.4 o alle impostazioni Google Sites.
+
 ## 0.2.4 – Controllo video sovrapposto
 - Pulsante riproduzione/pausa sovrapposto in alto a destra, senza fascia aggiuntiva e distante dal logo in basso a destra.
 - Conservate le modalità autonoma e incorporata della 0.2.3 e tutte le altre impostazioni.

@@ -1,0 +1,40 @@
+# Mon Rêve 2.0 – Regole grafiche e tecniche
+Versione 0.2.5 – sperimentale.
+
+## Regola d'oro: responsive
+- Approccio mobile-first, griglie fluide e breakpoint dipendenti dal contenuto.
+- Nessun overflow orizzontale; nessuna larghezza fissa per il contenuto principale.
+- Testare almeno 320, 375, 390, 768, 1024 e 1440 pixel e in iframe.
+- Controlli touch comodi (altezza minima 44 px), focus visibile, titoli leggibili.
+- Rispetto di prefers-reduced-motion; video con pausa/riproduzione e immagine di fallback.
+- Immagini WebP quando opportuno, caricamento differito sotto la piega, nessuna libreria esterna.
+- CSS comune in common.css e responsive.css; stili specifici separati in home.css.
+- Google Sites mantiene header e menu nativi; la presenza del footer nativo in un incorporamento a pagina intera va verificata. Nessuna duplicazione del logo introduttivo nella pagina incorporata.
+- Colori: bordeaux #361f25, oro #d4af37, avorio #f8f3e9, antracite #292522 (proposta da collaudare).
+- I link esistenti alle sottopagine e ai social aprono una nuova scheda per evitare il problema della navigazione annidata dentro l'iframe.
+- Le pagine restano sperimentali (noindex non equivale a protezione). Verificare hosting definitivo e funzionamento effettivo in Google Sites prima del rilascio.
+
+## Revisione 0.2.1
+- Menù: una colonna sotto 23rem, due fino a 60rem, quattro da 60rem.
+- Video 16:9 senza ritaglio; introduzione con spazi più compatti sui monitor.
+- Pittogrammi decorativi accanto ai nomi dei social, senza librerie esterne.
+- Animazioni facoltative con rispetto delle preferenze di movimento.
+- Verifiche grafiche della 0.2.0 su Chrome: 320, 420, 768, 1024 e 1920 px. La 0.2.1 richiede ricollaudo, così come i link e l'iframe Google Sites.
+
+## Revisione 0.2.3 – Integrazione
+- URL autonomo: https://gdipuma63.github.io/monrevebarsrls/
+- URL incorporato esplicito: https://gdipuma63.github.io/monrevebarsrls/?embed=1
+- Il rilevamento iframe è automatico; non occorre sostituire l’URL già incorporato in Google Sites. Il parametro embed=1 permette di simulare la modalità anche in una scheda autonoma.
+- Con JavaScript disattivato, il logo autonomo rimane visibile come fallback.
+- Il pulsante di controllo video è in una fascia sotto il filmato, senza coprire il contenuto del video.
+- Verificare che il footer originale sia presente prima di decidere se occorra un footer HTML condiviso. Verificare i collegamenti alle sottopagine quando accessibili; il sito Google Sites può essere non pubblico durante il collaudo.
+
+## Revisione 0.2.4
+- Il controllo riproduzione/pausa torna in sovrapposizione nell’angolo superiore destro del filmato, senza alterarne l’altezza. Area di interazione minima 44 px.
+
+## Revisione 0.2.5 – Footer comune
+- Fonte unica per il footer dinamico: components/footer.html. Lo stile risiede in css/common.css.
+- In ciascuna nuova pagina usare un elemento footer con classe site-footer e attributo data-site-footer, fuori da main, e includere common.js con defer. Il caricamento risolve i percorsi a partire dall’URL di common.js.
+- Conservare una copia statica del componente nelle pagine come fallback, con percorsi relativi alla pagina; aggiornarla nei successivi rilasci se cambiano i recapiti o le informative.
+- Collegamenti alle informative Iubenda forniti dall’utente; nessuna integrazione di script Iubenda in questa revisione. Validare dati societari e informative rispetto al sito definitivo prima del rilascio.
+- Da collaudare: footer completo in Google Sites su computer/tablet/smartphone, link, telefono e posta.
