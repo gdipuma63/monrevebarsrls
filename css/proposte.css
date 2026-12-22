@@ -1,0 +1,24 @@
+/* Struttura delle proposte: colori, tipografia, cornici e footer ereditati. */
+.proposal-hero-media{position:relative;overflow:hidden;aspect-ratio:16/10;width:100%;background:var(--burgundy-dark)}
+/* Il PNG originale ha una fascia scura a destra: ritaglio esclusivamente CSS. */
+.proposal-hero-media img{position:absolute;inset:0 auto 0 0;width:113.2%;max-width:none;height:100%;object-fit:cover;object-position:left 48%}
+.proposal-nav{position:sticky;top:1px;z-index:10;background:var(--ivory);border-bottom:1px solid var(--media-frame-antique)}
+.proposal-nav-inner{max-width:var(--content-width);margin:auto;padding:.65rem var(--gutter);display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.35rem}
+.proposal-nav .button{min-height:44px;padding:.45rem .35rem;font-size:clamp(.84rem,1.8vw,1rem);color:var(--burgundy);background:#fffaf0;border-color:var(--media-frame-antique);--interactive-hover-bg:var(--gold);line-height:1.2}
+.proposal-nav .button:focus-visible{outline-offset:2px}
+.proposal-category{scroll-margin-top:6.5rem}
+.proposal-category:nth-of-type(odd){background:#f0e7dc}
+.proposal-category .section{padding-block:clamp(2.5rem,5vw,4.75rem)}
+.proposal-gallery{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(.65rem,2vw,1.4rem)}
+.proposal-photo{position:relative;overflow:hidden;aspect-ratio:1/1;min-width:0;background:#ede2d3}
+.proposal-photo:first-child{grid-column:1/-1;aspect-ratio:4/3}
+.proposal-photo img{width:100%;height:100%;position:absolute;inset:0;object-fit:cover;object-position:center}
+.proposal-photo-crop img{transform:scale(1.18)} /* Esclude la vecchia cornice incorporata nelle foto del pranzo. */
+@media(min-width:40rem){
+  .proposal-nav-inner{grid-template-columns:repeat(4,minmax(0,1fr));gap:.65rem}
+  .proposal-category{scroll-margin-top:4rem}
+  .proposal-gallery{grid-template-columns:repeat(3,minmax(0,1fr))}
+  .proposal-photo:first-child{grid-column:auto;aspect-ratio:1/1}
+}
+@media(min-width:48rem){.proposal-hero-media{aspect-ratio:16/9}}
+@media print{.proposal-nav{position:static}.proposal-photo{break-inside:avoid}}

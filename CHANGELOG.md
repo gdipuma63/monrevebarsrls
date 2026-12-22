@@ -1,5 +1,12 @@
 # Changelog
 
+## 0.5.0 – Le nostre proposte
+- Nuova pagina unica con titolo Un sogno di sapori, quattro categorie, indice interno fisso durante lo scorrimento e gallerie fotografiche responsive.
+- Foto originale Menù/Menù1.png utilizzata in apertura; ritaglio solo CSS. Gallerie con risorse già presenti, senza listino o prezzi non confermati.
+- Riutilizzati cornici della v0.4.8, CSS condiviso, footer e interazioni comuni.
+- Le quattro schede della Home di test collegano direttamente gli anchor della nuova pagina; aggiornato il pulsante di Chi siamo. Link in nuova scheda anche da iframe, in attesa dell’integrazione Google Sites.
+- Le pagine e il sottomenu nativi di Google Sites restano invariati fino al collaudo; non cancellare le pagine precedenti.
+
 ## 0.4.8 – Spessore contestuale delle cornici fotografiche
 - Aumentata a 2px la cornice oro antico sulle sezioni chiare, mantenendo 1px sulle hero bordeaux.
 - Spessore e colore ereditari centralizzati in common.css; angoli retti e assenza di ombra permanente invariati.

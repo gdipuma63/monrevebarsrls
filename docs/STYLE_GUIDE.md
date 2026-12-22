@@ -155,3 +155,9 @@ Versione 0.4.6 – sperimentale.
 ## Revisione 0.4.8 – Spessore contestuale delle cornici
 - La variabile --media-frame-width vale 2px per le sezioni chiare e 1px per .hero e .page-hero bordeaux. Il valore viene ereditato insieme al colore contestuale.
 - Stessa classe media-frame, angoli retti, senza ombra permanente.
+
+## Revisione 0.5.0 – Le nostre proposte
+- La pagina pages/le-nostre-proposte.html usa common.css e pages.css; proposte.css definisce solo layout specifici e colori contestuali. Le cornici fotografiche mantengono lo standard 0.4.8.
+- Anchor stabili: #colazione, #pranzo, #cocktails, #dolci-e-dessert. Indice sticky a 4 colonne su schermi ampi e 2 su schermi piccoli, con margini di scorrimento per evitare che i titoli finiscano sotto l’indice.
+- Catalogo fotografico, non listino. Foto originali conservate; eventuali ritagli sono CSS. Verificare su desktop e smartphone dopo il deployment.
+- Integrazione Google Sites da completare dopo l’approvazione: nuova voce singola Le nostre proposte, nascondere le vecchie voci dalla navigazione senza eliminarle; verificare la destinazione dei link interni dall’iframe.
