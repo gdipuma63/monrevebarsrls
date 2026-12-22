@@ -1,5 +1,5 @@
 # Mon Rêve 2.0 – Regole grafiche e tecniche
-Versione 0.4.6 – sperimentale.
+Versione 0.5.2 – sperimentale.
 
 ## Regola d'oro: responsive
 - Approccio mobile-first, griglie fluide e breakpoint dipendenti dal contenuto.
@@ -11,7 +11,7 @@ Versione 0.4.6 – sperimentale.
 - CSS comune in common.css e responsive.css; stili specifici separati in home.css.
 - Google Sites mantiene header e menu nativi; la presenza del footer nativo in un incorporamento a pagina intera va verificata. Nessuna duplicazione del logo introduttivo nella pagina incorporata.
 - Colori: bordeaux #361f25, oro #d4af37, avorio #f8f3e9, antracite #292522 (proposta da collaudare).
-- I link esistenti alle sottopagine e ai social aprono una nuova scheda per evitare il problema della navigazione annidata dentro l'iframe.
+- Gestire i link interpagina con js/navigation.js (regole 0.5.2 sotto). I link esterni conservano il comportamento specificato nel markup.
 - Le pagine restano sperimentali (noindex non equivale a protezione). Verificare hosting definitivo e funzionamento effettivo in Google Sites prima del rilascio.
 
 ## Revisione 0.2.1
@@ -165,3 +165,12 @@ Versione 0.4.6 – sperimentale.
 ## Revisione 0.5.1 – Indici di sezione
 - Applicare data-section-nav a un indice di link interni e includere js/section-nav.js per sincronizzare aria-current="location" con la sezione effettivamente visualizzata. La linea di riferimento segue l’altezza dell’indice sticky.
 - La categoria corrente è oro (--gold) con testo bordeaux scuro; nessuna selezione fuori dalle categorie. I link funzionano anche senza JavaScript.
+
+
+## Revisione 0.5.2 – Navigazione interpagina
+- Includere js/navigation.js con defer in tutte le pagine principali. Usare un href relativo funzionante verso la versione HTML autonoma e data-site-page con una chiave presente in sitePaths; il fallback statico usa target="_blank" rel="noopener noreferrer".
+- In iframe o con ?embed=1 i link generali passano al percorso Google Sites corrispondente e aprono una nuova scheda. Nel sito HTML autonomo i link rimangono relativi e aprono nella stessa scheda. Non navigare _top: l'iframe Google Sites pubblicato non concede le autorizzazioni necessarie.
+- Per un link a una sezione (es. le quattro schede della Home) usare anche data-site-section con l'id dell'anchor, conservando l'href relativo completo di #id. Questi link rimangono verso GitHub anche in iframe, in nuova scheda. Non presumere che l'anchor di Google Sites venga trasmesso all'iframe.
+- Le ancore della stessa pagina, i link a social, contatti, mappa e informative non sono classificati come data-site-page e non vengono alterati. Nessun uso di storage, cookie o accesso al documento padre.
+- I percorsi personalizzati riportati dall'utente sono home, chi-siamo, le-nostre-proposte, dove-siamo. Verificare che siano quelli effettivi dopo la pubblicazione Google Sites, che la nuova Home sia iniziale e le vecchie pagine siano archiviate senza cancellazioni.
+- Collaudo: prima link autonomi GitHub (inclusi i quattro anchor); opzione ?embed=1 per verificare le destinazioni; dopo pubblicazione Google Sites, controllare i cinque collegamenti interpagina generali e i quattro link di categoria. Il risultato finale nel sito incorporato è da verificare in condizioni reali.

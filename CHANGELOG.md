@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.5.2 – Consolidamento della navigazione interna
+- Centralizzate in js/navigation.js le destinazioni Google Sites: home, chi-siamo, le-nostre-proposte, dove-siamo. Collegamenti interpagina generali incorporati aperti in nuova scheda Google Sites; in modalità autonoma restano relativi e nella stessa scheda.
+- Le quattro schede fotografiche Home mantengono gli anchor GitHub diretti, anche in iframe (nuova scheda), in attesa di una soluzione compatibile con Google Sites per il passaggio della categoria.
+- Verificato sull’iframe del sito pubblicato: sandbox senza allow-top-navigation o allow-top-navigation-by-user-activation; non tentare di navigare il documento padre. Link locali, mappa, contatti, social e informative invariati.
+- Richiede pubblicazione dei percorsi personalizzati definitivi su Google Sites e collaudo dopo il deployment GitHub Pages. Nessuna modifica a grafica, risorse, footer o contenuti.
+
 ## 0.5.1 – Evidenziazione della categoria corrente
 - Indice delle proposte: pulsante oro per la sezione corrente, sincronizzato con lo scorrimento manuale, i link interni e l’accesso diretto con anchor.
 - Logica riutilizzabile in js/section-nav.js con aria-current="location"; nessuna riscrittura dell’URL o modifica al normale comportamento dei link.
