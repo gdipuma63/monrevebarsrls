@@ -1,5 +1,5 @@
 # Mon Rêve 2.0 – Regole grafiche e tecniche
-Versione 0.3.3 – sperimentale.
+Versione 0.3.4 – sperimentale.
 
 ## Regola d'oro: responsive
 - Approccio mobile-first, griglie fluide e breakpoint dipendenti dal contenuto.
@@ -99,3 +99,9 @@ Versione 0.3.3 – sperimentale.
 - I due blocchi mantengono le colonne da 48rem e si dispongono verticalmente sotto tale soglia. Linee oro sopra i titoli come nella sezione storia.
 - Il pulsante Scopri il menù usa il CSS comune e conserva provvisoriamente il link ../index.html#menu, fino alla realizzazione della pagina unificata.
 - Testi, date, Home, footer e navigazione Google Sites invariati. Ricollaudare su desktop, tablet e smartphone.
+
+## Revisione 0.3.4 – Vetrina del bancone
+- La fotografia originale Locale/IlNostroImpegno.png è conservata integralmente in assets/images/locale/vetrina-bancone.png.
+- Fascia panoramica 2,5:1, a larghezza fluida e allineata al contenuto; object-fit:cover e object-position:center 72% per valorizzare i prodotti, senza deformazioni.
+- La precedente risorsa fotografica resta disponibile, nessuna eliminazione.
+- Il pulsante Dove siamo conserva il collegamento al sito Google Sites originale in attesa della pagina v0.4.0; la navigazione non viene modificata.

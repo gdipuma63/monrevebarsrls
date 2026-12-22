@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.3.4 – Sostituzione fotografia del bancone
+- Utilizzata la fotografia originale IlNostroImpegno.png, già presente nel sito Google Sites, su indicazione dell’utente.
+- Fascia panoramica allineata ai margini dei due blocchi editoriali; ritaglio esclusivamente CSS, concentrato sui prodotti della vetrina.
+- Testi, date, collegamenti, Home e footer invariati.
+
 ## 0.3.3 – Perfezionamento sezioni proposte e impegno
 - Aggiunta Foto2.jpg originale del bancone sopra i due blocchi editoriali, centrata e senza ritaglio.
 - Linee divisorie dorate sopra le intestazioni, in continuità con la storia del locale; pulsante dorato Scopri il menù al posto del collegamento testuale.
