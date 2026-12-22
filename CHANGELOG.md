@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.5.3 – Navigazione autonoma centralizzata
+- Header HTML comune generato in js/navigation.js solo in modalità autonoma, logo originale e quattro voci con pagina corrente in oro; menu mobile espandibile, supporto tastiera ed Escape.
+- Header sticky con altezza riservata; indice delle proposte sticky sotto il nuovo header, offset di scorrimento adeguato anche agli anchor diretti. In iframe o con ?embed=1 resta solo la barra nativa Google Sites.
+- Home autonoma senza logo duplicato; CSS comune e URL delle risorse relativi alla radice del progetto, per consentire future migrazioni. Nessuna modifica alle destinazioni v0.5.2 o agli asset.
+- Verificare su desktop e smartphone il menu, il passaggio fra le pagine, i link diretti alle categorie e l’assenza di doppia barra su Google Sites.
+
 ## 0.5.2 – Consolidamento della navigazione interna
 - Centralizzate in js/navigation.js le destinazioni Google Sites: home, chi-siamo, le-nostre-proposte, dove-siamo. Collegamenti interpagina generali incorporati aperti in nuova scheda Google Sites; in modalità autonoma restano relativi e nella stessa scheda.
 - Le quattro schede fotografiche Home mantengono gli anchor GitHub diretti, anche in iframe (nuova scheda), in attesa di una soluzione compatibile con Google Sites per il passaggio della categoria.

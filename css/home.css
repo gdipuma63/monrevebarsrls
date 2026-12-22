@@ -38,9 +38,8 @@
  @keyframes subtle-entry{from{opacity:.5;transform:translateY(7px)}to{opacity:1;transform:translateY(0)}}
 }
 
-/* In Google Sites il marchio è già presente nella navigazione nativa.
-   La versione autonoma conserva il logo e le spaziature originali. */
-.is-embedded .brand-mark{display:none}
+/* Il logo compare una sola volta, nella barra nativa o nella barra HTML. */
+:is(.is-embedded,.has-standalone-nav) .brand-mark{display:none}
 @media(max-width:47.999rem){
- .is-embedded .hero-copy{padding-block:clamp(1.25rem,4vw,2rem);gap:.7rem}
+ :is(.is-embedded,.has-standalone-nav) .hero-copy{padding-block:clamp(1.25rem,4vw,2rem);gap:.7rem}
 }

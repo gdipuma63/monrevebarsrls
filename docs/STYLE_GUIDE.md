@@ -1,5 +1,5 @@
 # Mon Rêve 2.0 – Regole grafiche e tecniche
-Versione 0.5.2 – sperimentale.
+Versione 0.5.3 – sperimentale.
 
 ## Regola d'oro: responsive
 - Approccio mobile-first, griglie fluide e breakpoint dipendenti dal contenuto.
@@ -174,3 +174,11 @@ Versione 0.5.2 – sperimentale.
 - Le ancore della stessa pagina, i link a social, contatti, mappa e informative non sono classificati come data-site-page e non vengono alterati. Nessun uso di storage, cookie o accesso al documento padre.
 - I percorsi personalizzati riportati dall'utente sono home, chi-siamo, le-nostre-proposte, dove-siamo. Verificare che siano quelli effettivi dopo la pubblicazione Google Sites, che la nuova Home sia iniziale e le vecchie pagine siano archiviate senza cancellazioni.
 - Collaudo: prima link autonomi GitHub (inclusi i quattro anchor); opzione ?embed=1 per verificare le destinazioni; dopo pubblicazione Google Sites, controllare i cinque collegamenti interpagina generali e i quattro link di categoria. Il risultato finale nel sito incorporato è da verificare in condizioni reali.
+
+
+## Revisione 0.5.3 – Header autonomo condiviso
+- Caricare js/navigation.js in head prima dei CSS (senza defer) per rilevare immediatamente la modalità iframe o ?embed=1 ed evitare una doppia barra. Il componente è generato esclusivamente in modalità autonoma nel placeholder <header class="standalone-header" data-site-header>; in caso di JavaScript non disponibile rimangono i link HTML statici.
+- La configurazione pages in navigation.js è la fonte unica delle quattro etichette, percorsi Google Sites (key) e file HTML (html). URL di navigazione e logo autonomi risolti rispetto alla directory dello script, non rispetto all'account GitHub. Colore attivo oro, aria-current="page"; nessuna ricerca fittizia.
+- Header sticky alto 57px, separatore inferiore oro, breakpoint 56rem per menu mobile a scomparsa. Il menu mobile si chiude con clic esterno, selezione, Escape, cambio breakpoint o ritorno alla pagina.
+- --site-header-offset vale 0 in iframe e 57px in modalità autonoma; scroll-padding-top e top dell'indice proposte utilizzano questa variabile. Non aggiungere offset fissi nei singoli link. Il logo della hero Home è nascosto se esiste già una barra con logo.
+- Su Google Sites non occorre modificare gli incorporamenti. I quattro riquadri Home mantengono il link GitHub diretto, ora con navigazione autonoma visibile nella nuova scheda. Verificare il rendering reale dopo il deployment.
