@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.3.0 – Avvio pagine interne: Chi siamo
+- Home 0.2.13 consolidata come riferimento grafico; nessuna modifica al suo HTML, CSS, JS o asset.
+- Aggiunta pages/chi-siamo.html con testi proposti, foto originali già presenti nel progetto, footer condiviso completo e CSS dedicato riutilizzabile.
+- Collaudo dei testi con la pagina Google Sites originale e verifica visiva della nuova pagina ancora da effettuare.
+- Collegamenti e navigazione Google Sites esistenti invariati.
+
 ## 0.2.13 – Centratura marchio nel footer mobile e tablet
 - Sotto 64rem il blocco del marchio dispone il logo sopra il nome e centra tutti i testi.
 - Conservati i layout delle griglie, i contatti, WhatsApp, le informative e la disposizione desktop.

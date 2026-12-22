@@ -1,5 +1,5 @@
 # Mon Rêve 2.0 – Regole grafiche e tecniche
-Versione 0.2.13 – sperimentale.
+Versione 0.3.0 – sperimentale.
 
 ## Regola d'oro: responsive
 - Approccio mobile-first, griglie fluide e breakpoint dipendenti dal contenuto.
@@ -72,3 +72,10 @@ Versione 0.2.13 – sperimentale.
 ## Revisione 0.2.13 – Centratura footer
 - Smartphone e tablet sotto 64rem: logo sopra il nome del locale e testi del blocco marchio centrati. Da 64rem rimane la disposizione orizzontale desktop.
 - Invariati i breakpoint della griglia, il footer contestuale e gli altri blocchi.
+
+## Revisione 0.3.0 – Pagine interne
+- Home 0.2.13: riferimento grafico consolidato sulla base delle anteprime fornite dall'utente (Samsung Galaxy A55, Galaxy Z Fold 6, iPad Mini, Surface Pro 10 e desktop). Si tratta di simulazioni, non di prove su dispositivi fisici.
+- Le pagine interne in pages/ caricano ../css/common.css, ../css/pages.css e ../js/common.js. Dichiarano un proprio data-page e conservano il fallback statico del footer; le tre icone social sono mostrate sopra Scrivici/WhatsApp.
+- Prima pagina: pages/chi-siamo.html. Testi editoriali proposti, in attesa di confronto con i contenuti originali; nessun dato storico, prezzo od orario aggiunto.
+- URL di prova: https://gdipuma63.github.io/monrevebarsrls/pages/chi-siamo.html
+- Integrare in Google Sites come pagina di prova separata, non sostituire la pagina originaria fino ad approvazione; mantenere i link Home esistenti sino alla migrazione.
