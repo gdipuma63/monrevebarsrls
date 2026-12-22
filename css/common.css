@@ -1,7 +1,35 @@
-/* Stili condivisi — palette provvisoria, da approvare. */
-:root { --ink:#192b3b; --paper:#f8f3e9; --gold:#c5a059; }
-* { box-sizing:border-box; }
-body { margin:0; color:var(--ink); background:var(--paper); font-family:system-ui,sans-serif; line-height:1.55; }
-.test { max-width:42rem; margin:clamp(2rem,10vw,8rem) auto; padding:2rem; text-align:center; }
-.brand { font-family:Georgia,serif; font-size:clamp(2.5rem,8vw,4.5rem); margin:0; font-style:italic; }
-#status { border-top:1px solid var(--gold); padding-top:1rem; }
+/* Fondamenti condivisi. Mobile-first, per pagine autonome o incorporate. */
+:root {
+  --burgundy:#361f25; --burgundy-dark:#28171c; --gold:#d4af37;
+  --ivory:#f8f3e9; --ink:#292522; --muted:#655952;
+  --serif:Georgia,'Times New Roman',serif; --sans:system-ui,-apple-system,'Segoe UI',sans-serif;
+  --gutter:clamp(1.25rem,5vw,4.75rem); --content-width:86rem;
+}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:1rem}
+body{margin:0;color:var(--ink);background:var(--ivory);font-family:var(--sans);line-height:1.55}
+main,section,div{min-width:0}
+img,video{display:block;max-width:100%}
+button,a{-webkit-tap-highlight-color:transparent}
+a{color:inherit;text-decoration:none}
+button{font:inherit;cursor:pointer}
+a:focus-visible,button:focus-visible{outline:3px solid #e8ad2d;outline-offset:4px}
+h1,h2,h3,p{margin:0}
+h1,h2,h3{font-family:var(--serif);font-weight:400;line-height:1.13}
+.eyebrow{font-size:.76rem;letter-spacing:.18em;text-transform:uppercase;font-weight:650}
+.button{display:inline-flex;align-items:center;justify-content:center;gap:.8rem;min-height:48px;padding:.85rem 1.4rem;font-weight:650;text-align:center;border:1px solid transparent;letter-spacing:.02em;transition:background .2s,color .2s}
+.button-gold{background:var(--gold);color:var(--burgundy-dark)}
+.button-gold:hover{background:#e8c85b}
+.button-outline{border-color:#e4cc7b;color:var(--ivory)}
+.button-outline:hover{background:rgba(255,255,255,.1)}
+.text-link{display:inline-flex;align-items:center;gap:.75rem;min-height:44px;border-bottom:1px solid currentColor;font-weight:650}
+.section{max-width:var(--content-width);margin:auto;padding:clamp(3rem,7vw,6rem) var(--gutter)}
+.section-heading{text-align:center;margin:0 auto clamp(1.5rem,4vw,2.7rem)}
+.section-heading .eyebrow{margin-bottom:.75rem;color:#765127}
+.section-heading h2{font-size:clamp(2rem,4.5vw,3.8rem);color:var(--burgundy)}
+[hidden]{display:none!important}
+/* Conserva il test tecnico della v0.1.0. */
+.test{max-width:42rem;margin:clamp(2rem,10vw,8rem) auto;padding:2rem;text-align:center}
+.brand{font-family:var(--serif);font-size:clamp(2.5rem,8vw,4.5rem);margin:0;font-style:italic}
+#status{border-top:1px solid var(--gold);padding-top:1rem}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation-duration:.01ms!important;transition-duration:.01ms!important}}

@@ -1,3 +1,18 @@
-/* Regole responsive condivise. */
-@media (max-width:480px) { .test { padding:1.25rem; } }
-@media (prefers-reduced-motion:reduce) { *, *::before, *::after { animation-duration:0.01ms !important; transition-duration:0.01ms !important; } }
+/* Regola d'oro: progettazione mobile-first. I breakpoint seguono il contenuto. */
+@media(min-width:48rem){
+ .hero{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
+ .hero-media video{position:absolute;inset:0;aspect-ratio:auto}
+ .menu-grid{grid-template-columns:repeat(4,minmax(0,1fr))}
+ .story{grid-template-columns:minmax(0,.92fr) minmax(0,1.08fr)}
+ .story-image img{aspect-ratio:4/4}
+ .visit{flex-direction:row;align-items:center;justify-content:space-between}
+}
+@media(min-width:80rem){
+ .hero-copy{padding-left:max(var(--gutter),calc((100vw - 76rem)/2))}
+ .visit{padding-left:max(var(--gutter),calc((100vw - 76rem)/2));padding-right:max(var(--gutter),calc((100vw - 76rem)/2))}
+}
+@media(max-width:23rem){
+ .menu-grid{grid-template-columns:1fr}
+ .hero .button,.visit-actions,.visit-actions .button{width:100%}
+ .social-links a{flex:1 1 100%;text-align:center}
+}

@@ -1,2 +1,95 @@
 <!doctype html>
-<html lang="it"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="noindex, nofollow"><title>Mon Rêve — Ambiente di sviluppo</title><link rel="stylesheet" href="css/common.css"><link rel="stylesheet" href="css/responsive.css"><script src="js/common.js" defer></script></head><body><main class="test"><p class="brand">Mon Rêve</p><h1>Ambiente di sviluppo</h1><p>Struttura tecnica iniziale — versione 0.1.0</p><p id="status" role="status">HTML e CSS caricati.</p></main></body></html>
+<html lang="it">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="theme-color" content="#361f25">
+  <title>Mon Rêve — Il piacere di fermarsi</title>
+  <meta name="description" content="Mon Rêve, un caffè a Palermo di fronte alla stazione Notarbartolo. Colazione, pranzo, cocktails e dolci.">
+  <link rel="icon" href="assets/images/logo/logo-principale.png">
+  <link rel="stylesheet" href="css/common.css">
+  <link rel="stylesheet" href="css/home.css">
+  <link rel="stylesheet" href="css/responsive.css">
+  <script src="js/common.js" defer></script>
+</head>
+<body>
+  <main>
+    <section class="hero" aria-labelledby="titolo">
+      <div class="hero-copy">
+        <img class="brand-mark" src="assets/images/logo/logo-trasparente.png" alt="Mon Rêve" width="500" height="500">
+        <p class="eyebrow">Caffè · Palermo</p>
+        <h1 id="titolo">Il piacere di fermarsi.<br><em>Il gusto di restare.</em></h1>
+        <p class="hero-subtitle">Un luogo speciale per ogni momento della giornata, tra gusto, eleganza e convivialità.</p>
+        <a class="button button-gold" href="#menu">Esplora il menù <span aria-hidden="true">↓</span></a>
+      </div>
+      <div class="hero-media">
+        <video id="hero-video" muted loop playsinline preload="none" poster="assets/images/locale/video-poster.webp" aria-label="Preparazione del caffè al Mon Rêve">
+          <source src="assets/videos/presentazione-bar.mp4" type="video/mp4">
+        </video>
+        <button id="video-toggle" class="video-toggle" type="button" aria-controls="hero-video" hidden>Riproduci video</button>
+      </div>
+    </section>
+    <section class="section menu-section" id="menu" aria-labelledby="menu-title">
+      <div class="section-heading">
+        <p class="eyebrow">Dalla mattina alla sera</p>
+        <h2 id="menu-title">Ogni momento ha il suo gusto.</h2>
+      </div>
+      <div class="menu-grid">
+        <a class="menu-card" href="https://sites.google.com/view/monrevebarsrls/men%C3%B9/colazione" target="_blank" rel="noopener noreferrer">
+          <img src="assets/images/colazione/cappuccino-cornetto.webp" alt="" loading="lazy" decoding="async">
+          <div class="menu-card-copy"><h3>Colazione</h3><span aria-hidden="true">↗</span></div>
+        </a>
+        <a class="menu-card" href="https://sites.google.com/view/monrevebarsrls/men%C3%B9/pranzo" target="_blank" rel="noopener noreferrer">
+          <img src="assets/images/pranzo/verdure.webp" alt="" loading="lazy" decoding="async">
+          <div class="menu-card-copy"><h3>Pranzo</h3><span aria-hidden="true">↗</span></div>
+        </a>
+        <a class="menu-card" href="https://sites.google.com/view/monrevebarsrls/men%C3%B9/cocktails" target="_blank" rel="noopener noreferrer">
+          <img src="assets/images/cocktails/cocktail-agrumi.webp" alt="" loading="lazy" decoding="async">
+          <div class="menu-card-copy"><h3>Cocktails</h3><span aria-hidden="true">↗</span></div>
+        </a>
+        <a class="menu-card" href="https://sites.google.com/view/monrevebarsrls/men%C3%B9/dolci-e-dessert" target="_blank" rel="noopener noreferrer">
+          <img src="assets/images/dessert/torta.webp" alt="" loading="lazy" decoding="async">
+          <div class="menu-card-copy"><h3>Dolci e Dessert</h3><span aria-hidden="true">↗</span></div>
+        </a>
+      </div>
+    </section>
+    <section class="story" aria-labelledby="story-title">
+      <div class="story-image"><img src="assets/images/locale/libreria.webp" alt="Libreria e dettagli decorativi all'interno del Mon Rêve" loading="lazy" decoding="async"></div>
+      <div class="story-copy">
+        <p class="eyebrow">L'atmosfera del Mon Rêve</p>
+        <h2 id="story-title">Una pausa da vivere.</h2>
+        <p>Il calore del legno, le composizioni floreali, la libreria e i dettagli che rendono il nostro ambiente unico. Un piccolo spazio di tranquillità nel cuore della città.</p>
+        <a class="text-link" href="https://sites.google.com/view/monrevebarsrls/chi-siamo" target="_blank" rel="noopener noreferrer">Scopri chi siamo <span aria-hidden="true">↗</span></a>
+      </div>
+    </section>
+    <section class="section social-section" aria-labelledby="social-title">
+      <div class="section-heading">
+        <p class="eyebrow">Il Mon Rêve, ogni giorno</p>
+        <h2 id="social-title">Seguici sui social.</h2>
+      </div>
+      <div class="social-grid" aria-hidden="true">
+        <img src="assets/images/locale/tazze-tavolo.webp" alt="" loading="lazy" decoding="async">
+        <img src="assets/images/colazione/pasticceria.webp" alt="" loading="lazy" decoding="async">
+        <img src="assets/images/cocktails/cocktail-rosso.webp" alt="" loading="lazy" decoding="async">
+      </div>
+      <div class="social-links" aria-label="Canali social">
+        <a href="https://www.instagram.com/mon_reve.cafe" target="_blank" rel="noopener noreferrer">Instagram ↗</a>
+        <a href="https://www.facebook.com/monrevebar" target="_blank" rel="noopener noreferrer">Facebook ↗</a>
+        <a href="https://www.tiktok.com/@monrevecafe" target="_blank" rel="noopener noreferrer">TikTok ↗</a>
+      </div>
+    </section>
+    <section class="visit" aria-labelledby="visit-title">
+      <div>
+        <p class="eyebrow">Ti aspettiamo</p>
+        <h2 id="visit-title">Vieni a trovarci.</h2>
+        <p>Piazza Matteo Maria Boiardo, 13 · Palermo<br>Di fronte alla Stazione Notarbartolo.</p>
+      </div>
+      <div class="visit-actions">
+        <a class="button button-gold" href="https://sites.google.com/view/monrevebarsrls/dove-siamo" target="_blank" rel="noopener noreferrer">Dove siamo ↗</a>
+        <a class="button button-outline" href="https://wa.me/393290485724" target="_blank" rel="noopener noreferrer">WhatsApp ↗</a>
+      </div>
+    </section>
+  </main>
+</body>
+</html>
