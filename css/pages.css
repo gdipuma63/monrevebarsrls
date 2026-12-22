@@ -19,7 +19,7 @@
 .about-space .section{padding-block:clamp(2.5rem,5vw,4.5rem)}
 .section-heading>p:not(.eyebrow){color:var(--muted);max-width:42rem;margin:.75rem auto 0}
 .photo-grid{display:grid;gap:clamp(.85rem,2vw,1.4rem);grid-template-columns:minmax(0,1fr)}
-.photo-grid figure{margin:0;min-width:0;background:#fffaf0;border:1px solid #e3d6c9}
+.photo-grid figure{margin:0;min-width:0;background:#fffaf0}
 .photo-grid-media{position:relative;aspect-ratio:1/1;overflow:hidden}
 .photo-grid-media img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center}
 .photo-grid figcaption{padding:.85rem 1rem;color:var(--burgundy);font:clamp(1.1rem,2vw,1.4rem)/1.3 var(--serif)}

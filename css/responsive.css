@@ -2,7 +2,7 @@
 @media(min-width:48rem){
  .hero{grid-template-columns:minmax(0,.95fr) minmax(0,1.05fr);align-items:center;gap:clamp(1.5rem,4vw,4rem);padding:clamp(2.25rem,4vw,3.75rem) max(var(--gutter),calc((100vw - 86rem)/2))}
  .hero-copy{padding:0}
- .hero-media{align-self:center;border:1px solid #a68a6355}
+ .hero-media{align-self:center}
  .hero-media video{height:auto;aspect-ratio:16/9;object-fit:contain}
  .story{grid-template-columns:minmax(0,.92fr) minmax(0,1.08fr)}
  .story-image img{aspect-ratio:4/4}

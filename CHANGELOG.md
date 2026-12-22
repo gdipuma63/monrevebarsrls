@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.4.6 – Centralizzazione delle cornici fotografiche
+- Introdotta la classe comune media-frame con bordo oro attenuato da 1px, angoli retti e senza ombra permanente.
+- Applicata a video, fotografie editoriali, immagini social e schede fotografiche delle tre pagine; esclusi loghi, icone, mappa e pulsanti non fotografici.
+- Sostituiti i bordi locali delle schede menù, della galleria e del video con la cornice comune per evitare doppi bordi. Proporzioni, ritagli e animazioni conservati.
+- Aggiornati i riferimenti CSS; resa grafica da verificare dopo la pubblicazione.
+
 ## 0.4.5 – Centralizzazione della linea di separazione della navigazione
 - Aggiunta in common.css una linea dorata di 1px fissa in alto, a larghezza intera, su tutte le pagine che caricano il CSS comune.
 - Elemento esclusivamente decorativo, senza JavaScript, senza intercettare i clic e nascosto in stampa; visibile anche in modalità autonoma.

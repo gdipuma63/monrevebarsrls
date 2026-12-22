@@ -1,5 +1,5 @@
 # Mon Rêve 2.0 – Regole grafiche e tecniche
-Versione 0.4.5 – sperimentale.
+Versione 0.4.6 – sperimentale.
 
 ## Regola d'oro: responsive
 - Approccio mobile-first, griglie fluide e breakpoint dipendenti dal contenuto.
@@ -143,3 +143,7 @@ Versione 0.4.5 – sperimentale.
 - Regola unica body::before in common.css: linea di 1px in --gold, position:fixed, top:0 e larghezza del viewport, con pointer-events:none. Non duplicare la regola nelle pagine.
 - La linea appartiene alla pagina incorporata, non al menu nativo di Google Sites. È visibile anche nelle pagine autonome; nascosta in stampa.
 - Verificare che resti sotto la barra nativa allo scorrimento, su desktop, tablet e smartphone.
+
+## Revisione 0.4.6 – Cornici fotografiche
+- Usare la classe media-frame, definita in common.css, per foto e video o per la scheda che li contiene (una sola cornice per elemento). Colore --media-frame-color: oro #d4af37 all’80% di opacità, bordo 1px, angoli retti.
+- Escludere loghi, icone, mappe e pulsanti non fotografici; non duplicare bordi nelle regole locali. Conservare le proporzioni e gli effetti di interazione; collaudare su desktop e smartphone.

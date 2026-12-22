@@ -2,6 +2,7 @@
 :root {
   --burgundy:#361f25; --burgundy-dark:#28171c; --gold:#d4af37;
   --ivory:#f8f3e9; --ink:#292522; --muted:#655952;
+  --media-frame-color:#d4af37cc;
   --serif:Georgia,'Times New Roman',serif; --sans:system-ui,-apple-system,'Segoe UI',sans-serif;
   --gutter:clamp(1.25rem,5vw,4.75rem); --content-width:86rem;
 }
@@ -14,6 +15,8 @@ body::before{content:"";position:fixed;top:0;left:0;right:0;height:1px;backgroun
 @media print{body::before{display:none}}
 main,section,div{min-width:0}
 img,video{display:block;max-width:100%}
+/* Cornice fotografica condivisa. Applicare solo ai media visivi e alle relative schede. */
+.media-frame{border:1px solid var(--media-frame-color);border-radius:0}
 button,a{-webkit-tap-highlight-color:transparent}
 /* Collegamenti senza sottolineature in tutte le pagine e in tutti gli stati. */
 a{color:inherit;text-decoration:none}
