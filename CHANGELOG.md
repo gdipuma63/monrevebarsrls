@@ -1,5 +1,20 @@
 # Changelog
 
+## 0.2.10 – Separazione social e WhatsApp nel footer
+- Nelle sottopagine: «Seguici» sopra Facebook, Instagram e TikTok; «Scrivici» sotto il blocco social e sopra WhatsApp.
+- Nella Home resta soltanto il blocco «Scrivici».
+- Tre icone promozionali affiancate e centrate, con nomi e ritorno a capo sui formati stretti.
+
+## 0.2.9 – Etichette footer contestuale
+- Nelle sottopagine il titolo del blocco social diventa «Seguici e contattaci»; nella Home rimane «Scrivici».
+- Invariati icone, stili, collegamenti e logica contestuale della 0.2.8.
+
+## 0.2.8 – Footer contestuale e uniformità social
+- Footer comune: nella Home solamente WhatsApp (Scrivici), nelle altre pagine tutti i quattro canali (Seguici).
+- Marker HTML data-page="home" e regole CSS condivise, validi anche con fallback statico.
+- Un unico stile per le icone social nella Home e nel footer; WhatsApp utilizza ovunque l’immagine originale. Rimosse le frecce dai soli collegamenti social e WhatsApp.
+- Recapiti, informative, video, immagini e collegamenti invariati.
+
 ## 0.2.7 – Icone social nel footer
 - Sostituite le frecce dei social nel footer con pittogrammi colorati e nomi dei canali; utilizzata l’immagine WhatsApp originale del progetto.
 - Incluse tutte le modifiche della 0.2.6; nessuna modifica alle altre sezioni.

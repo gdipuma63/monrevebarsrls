@@ -1,5 +1,5 @@
 # Mon Rêve 2.0 – Regole grafiche e tecniche
-Versione 0.2.7 – sperimentale.
+Versione 0.2.10 – sperimentale.
 
 ## Regola d'oro: responsive
 - Approccio mobile-first, griglie fluide e breakpoint dipendenti dal contenuto.
@@ -47,3 +47,18 @@ Versione 0.2.7 – sperimentale.
 ## Revisione 0.2.7 – Icone social nel footer
 - Icone cromatiche accanto ai nomi, senza frecce, con etichette accessibili e interazione minima 44 px.
 - Pittogrammi CSS per Facebook, Instagram e TikTok; asset WhatsApp originale ottimizzato, in assets/icons/whatsapp.png. Nessuna libreria esterna.
+
+## Revisione 0.2.8 – Footer contestuale
+- Il body della Home dichiara data-page="home". Il CSS comune nasconde soltanto .footer-other-only e mostra .footer-home-only nella Home, senza modificare il caricamento del footer.
+- Le altre pagine non devono dichiarare data-page="home": mostrano automaticamente Seguici, Facebook, Instagram, TikTok e WhatsApp.
+- Le classi .social-icon e .social-icon--* sono condivise tra Home e sottopagine; mantenere le etichette testuali e la risorsa locale WhatsApp.
+- Le pagine Google Sites originali non cambiano fino alla loro migrazione.
+- Footer social: griglia 2×2 centrata nella terza colonna su desktop; sui tablet occupa una riga intera centrata, su smartphone è centrata nella disposizione verticale. Nella Home si presenta un unico collegamento WhatsApp con icona più grande.
+
+## Revisione 0.2.9 – Etichette
+- Home: «Scrivici» per WhatsApp. Sottopagine: «Seguici e contattaci» per i quattro canali nel footer.
+
+## Revisione 0.2.10 – Social e contatti separati
+- Il blocco .footer-follow contiene titolo Seguici e tre social affiancati; .footer-write contiene titolo Scrivici e WhatsApp in tutte le pagine.
+- Il marker data-page="home" nasconde l’intero blocco promozionale (.footer-other-only) nella Home.
+- Icone centrate con etichette sotto e ritorno a capo se necessario.

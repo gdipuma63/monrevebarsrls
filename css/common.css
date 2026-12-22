@@ -47,24 +47,34 @@ h1,h2,h3{font-family:var(--serif);font-weight:400;line-height:1.13}
 .footer-contact{text-align:center}
 .footer-contact address{font-style:normal;overflow-wrap:anywhere}
 .footer-contact address a{display:block;width:fit-content;max-width:100%;margin-inline:auto;padding:.45rem 0;text-decoration:underline;text-underline-offset:.2em}
-.footer-social-links{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.15rem .75rem}
-.footer-social-links a,.footer-policies a{display:inline-flex;align-items:center;gap:.3rem;min-height:44px;width:fit-content;text-decoration:underline;text-underline-offset:.2em}
+.footer-social-links a,.footer-whatsapp,.footer-policies a{display:inline-flex;align-items:center;gap:.3rem;min-height:44px;width:fit-content;text-decoration:underline;text-underline-offset:.2em}
 /* Social: pictogrammi riconoscibili, con etichette sempre leggibili. */
 .footer-social-links a{gap:.5rem;max-width:100%}
-.footer-social-icon{display:inline-grid;place-items:center;flex:none;width:1.5rem;height:1.5rem;border-radius:50%;line-height:1;text-decoration:none;color:#fff;font-family:Arial,sans-serif}
-.footer-icon-facebook{background:#1877f2;font-size:1.35rem;font-weight:700}
-.footer-icon-instagram{background:radial-gradient(circle at 30% 105%,#ffd465 0%,#f77737 29%,#e1306c 56%,#833ab4 90%)}
-.footer-icon-instagram>span{display:block;width:.94rem;height:.94rem;border:1.5px solid white;border-radius:30%;position:relative}
-.footer-icon-instagram>span::before{content:"";position:absolute;width:.44rem;height:.44rem;border:1.5px solid white;border-radius:50%;top:50%;left:50%;transform:translate(-50%,-50%)}
-.footer-icon-instagram>span::after{content:"";position:absolute;top:1px;right:1px;width:2px;height:2px;border-radius:50%;background:white}
-.footer-icon-tiktok{background:#141414;font-size:1.25rem;font-weight:700;text-shadow:-1px 0 #25f4ee,1px 0 #fe2c55}
+.social-icon{display:inline-grid;place-items:center;flex:none;width:1.5rem;height:1.5rem;border-radius:50%;line-height:1;text-decoration:none;color:#fff;font-family:Arial,sans-serif}
+.social-icon--facebook{background:#1877f2;font-size:1.35rem;font-weight:700}
+.social-icon--instagram{background:radial-gradient(circle at 30% 105%,#ffd465 0%,#f77737 29%,#e1306c 56%,#833ab4 90%)}
+.social-icon--instagram>span{display:block;width:.94rem;height:.94rem;border:1.5px solid white;border-radius:30%;position:relative}
+.social-icon--instagram>span::before{content:"";position:absolute;width:.44rem;height:.44rem;border:1.5px solid white;border-radius:50%;top:50%;left:50%;transform:translate(-50%,-50%)}
+.social-icon--instagram>span::after{content:"";position:absolute;top:1px;right:1px;width:2px;height:2px;border-radius:50%;background:white}
+.social-icon--tiktok{background:#141414;font-size:1.25rem;font-weight:700;text-shadow:-1px 0 #25f4ee,1px 0 #fe2c55}
+/* Footer contestuale: i social promozionali restano nelle sottopagine.
+   Il marker data-page="home" è dichiarato nel body; funziona anche senza JS. */
+.footer-social{text-align:center}
+.footer-social-links{display:flex;flex-wrap:wrap;justify-content:center;gap:.45rem clamp(.35rem,1vw,.85rem);max-width:100%}
+.footer-social-links a{flex-direction:column;gap:.35rem;padding:.25rem .15rem;font-size:.875rem;overflow-wrap:anywhere}
+.footer-follow{margin-bottom:1.15rem}
+body[data-page="home"] .footer-other-only{display:none}
+.footer-whatsapp{flex-direction:column;gap:.45rem;padding:.65rem .85rem}
+.footer-whatsapp .social-icon{width:2.75rem;height:2.75rem}
 .site-footer a:hover{color:#f5d774}
 .footer-bottom{border-top:1px solid #d4af3755;width:100%;padding:.55rem var(--gutter) clamp(1.5rem,3vw,2rem);font-size:.875rem}
 .footer-business{display:grid;gap:.2rem;margin-top:.25rem;font-size:.875rem;overflow-wrap:anywhere}
 .footer-policies{display:flex;justify-content:center;flex-wrap:wrap;gap:0 1.2rem;text-align:center}
 @media(min-width:48rem){
  .footer-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:2rem}
+ .footer-social{grid-column:1/-1}
 }
 @media(min-width:64rem){
  .footer-grid{grid-template-columns:minmax(0,1fr) minmax(0,1.12fr) minmax(0,1fr);gap:clamp(1.5rem,3vw,3rem)}
+ .footer-social{grid-column:auto}
 }
