@@ -1,5 +1,14 @@
 # Changelog
 
+## 0.2.7 – Icone social nel footer
+- Sostituite le frecce dei social nel footer con pittogrammi colorati e nomi dei canali; utilizzata l’immagine WhatsApp originale del progetto.
+- Incluse tutte le modifiche della 0.2.6; nessuna modifica alle altre sezioni.
+
+## 0.2.6 – Allineamento footer e informative
+- Recapiti centrati nella colonna Contatti, con dati fiscali e copyright sotto l’e-mail.
+- Divisore a tutta larghezza e informative centrate sotto la linea.
+- Aggiornati il componente condiviso e il fallback statico; nessun cambiamento alle altre sezioni.
+
 ## 0.2.5 – Footer comune
 - Componente HTML centralizzato in components/footer.html, caricato da common.js con percorsi indipendenti dalla sottopagina.
 - Footer compatto e responsive, con logo originale, recapiti, dati fiscali e social del vecchio sito.

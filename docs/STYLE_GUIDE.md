@@ -1,5 +1,5 @@
 # Mon Rêve 2.0 – Regole grafiche e tecniche
-Versione 0.2.5 – sperimentale.
+Versione 0.2.7 – sperimentale.
 
 ## Regola d'oro: responsive
 - Approccio mobile-first, griglie fluide e breakpoint dipendenti dal contenuto.
@@ -38,3 +38,12 @@ Versione 0.2.5 – sperimentale.
 - Conservare una copia statica del componente nelle pagine come fallback, con percorsi relativi alla pagina; aggiornarla nei successivi rilasci se cambiano i recapiti o le informative.
 - Collegamenti alle informative Iubenda forniti dall’utente; nessuna integrazione di script Iubenda in questa revisione. Validare dati societari e informative rispetto al sito definitivo prima del rilascio.
 - Da collaudare: footer completo in Google Sites su computer/tablet/smartphone, link, telefono e posta.
+
+## Revisione 0.2.6 – Disposizione footer
+- Contatti centrati, dati fiscali e copyright sotto l’e-mail. Su desktop la colonna Contatti è al centro del footer.
+- Il blocco delle informative è esterno al contenitore a larghezza massima: la linea superiore occupa tutta la larghezza della pagina; i link Iubenda sono centrati e possono andare a capo su schermi stretti.
+- Collaudo visivo da ripetere in anteprima Google Sites.
+
+## Revisione 0.2.7 – Icone social nel footer
+- Icone cromatiche accanto ai nomi, senza frecce, con etichette accessibili e interazione minima 44 px.
+- Pittogrammi CSS per Facebook, Instagram e TikTok; asset WhatsApp originale ottimizzato, in assets/icons/whatsapp.png. Nessuna libreria esterna.
