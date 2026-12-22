@@ -1,5 +1,5 @@
 # Mon Rêve 2.0 – Regole grafiche e tecniche
-Versione 0.5.3 – sperimentale.
+Versione 0.5.4 – sperimentale.
 
 ## Regola d'oro: responsive
 - Approccio mobile-first, griglie fluide e breakpoint dipendenti dal contenuto.
@@ -182,3 +182,12 @@ Versione 0.5.3 – sperimentale.
 - Header sticky alto 57px, separatore inferiore oro, breakpoint 56rem per menu mobile a scomparsa. Il menu mobile si chiude con clic esterno, selezione, Escape, cambio breakpoint o ritorno alla pagina.
 - --site-header-offset vale 0 in iframe e 57px in modalità autonoma; scroll-padding-top e top dell'indice proposte utilizzano questa variabile. Non aggiungere offset fissi nei singoli link. Il logo della hero Home è nascosto se esiste già una barra con logo.
 - Su Google Sites non occorre modificare gli incorporamenti. I quattro riquadri Home mantengono il link GitHub diretto, ora con navigazione autonoma visibile nella nuova scheda. Verificare il rendering reale dopo il deployment.
+
+
+## Revisione 0.5.4 – Navigazione verso il sito ufficiale
+- Google Sites è il sito ufficiale. La costante siteBase e le chiavi pages in js/navigation.js centralizzano i quattro percorsi pubblici. Home e logo puntano alla radice del sito; Chi siamo, Le nostre proposte e Dove siamo puntano ai rispettivi percorsi personalizzati, nella stessa scheda dalla barra autonoma.
+- Questa revisione sostituisce le destinazioni autonome delle v0.5.2 e v0.5.3: anche i collegamenti generali con data-site-page puntano a Google Sites. In iframe o con ?embed=1 si aprono in nuova scheda per rispettare il sandbox; fuori da iframe nella stessa scheda.
+- I soli collegamenti con data-site-section (quattro schede fotografiche Home) conservano il percorso HTML relativo e #categoria, in nuova scheda dall'iframe, nella stessa scheda fuori da iframe. Nessun marker di provenienza, storage, cookie o accesso al documento padre.
+- Le ancore locali, i contatti, le mappe, i social e le informative non vengono riscritti. Risorse e fallback HTML statici restano relativi al progetto.
+- Per una futura migrazione del sito ufficiale aggiornare siteBase e se necessario le chiavi/percorso nella configurazione centralizzata.
+- Collaudo: partire dalla Home Google Sites, cliccare le quattro schede e verificare l'anchor, l'evidenziazione della categoria e la barra autonoma. Cliccare ciascuna voce principale e il logo, verificando il ritorno alla corrispondente pagina Google Sites nella medesima scheda e senza doppio menu. Provare anche il pulsante Dove siamo dalla pagina autonoma delle proposte. Verificare desktop e smartphone.

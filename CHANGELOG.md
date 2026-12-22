@@ -1,5 +1,12 @@
 # Changelog
 
+## 0.5.4 – Navigazione verso il sito ufficiale
+- Pacchetto cumulativo con v0.5.3, installabile dalla v0.5.2 o v0.5.3.
+- Google Sites è il sito ufficiale: logo, Home, Chi siamo, Le nostre proposte e Dove siamo nella barra autonoma puntano ai rispettivi percorsi Google Sites nella stessa scheda.
+- Anche i collegamenti interpagina generali nel contenuto puntano a Google Sites; in iframe si aprono in nuova scheda per rispettarne il sandbox.
+- Solo le quattro schede fotografiche della Home conservano i link diretti agli anchor GitHub. Indice delle categorie, link locali ed esterni invariati. Nessun parametro di provenienza, cookie o storage.
+- Nessuna modifica grafica rispetto alla v0.5.3. Verificare la navigazione reale dopo il deployment.
+
 ## 0.5.3 – Navigazione autonoma centralizzata
 - Header HTML comune generato in js/navigation.js solo in modalità autonoma, logo originale e quattro voci con pagina corrente in oro; menu mobile espandibile, supporto tastiera ed Escape.
 - Header sticky con altezza riservata; indice delle proposte sticky sotto il nuovo header, offset di scorrimento adeguato anche agli anchor diretti. In iframe o con ?embed=1 resta solo la barra nativa Google Sites.

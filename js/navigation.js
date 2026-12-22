@@ -1,21 +1,26 @@
 'use strict';
-// Unico componente di navigazione per tutte le pagine. Percorsi HTML e risorse
-// relativi alla radice del progetto, indipendenti dall'utente GitHub o dal dominio.
+// Google Sites è il sito ufficiale; la barra autonoma vi riconduce.
+// Le categorie e le risorse HTML mantengono percorsi relativi al progetto.
 (() => {
   const scriptURL = document.currentScript?.src;
   const siteBase = 'https://sites.google.com/view/monrevebarsrls/';
   const pages = Object.freeze([
-    {key:'home', label:'Home', html:'index.html'},
-    {key:'chi-siamo', label:'Chi siamo', html:'pages/chi-siamo.html'},
-    {key:'le-nostre-proposte', label:'Le nostre proposte', html:'pages/le-nostre-proposte.html'},
-    {key:'dove-siamo', label:'Dove siamo', html:'pages/dove-siamo.html'}
+    {key:'home', label:'Home'},
+    {key:'chi-siamo', label:'Chi siamo'},
+    {key:'le-nostre-proposte', label:'Le nostre proposte'},
+    {key:'dove-siamo', label:'Dove siamo'}
   ]);
-  const embedded = window.self !== window.top ||
-    new URLSearchParams(window.location.search).get('embed') === '1';
+  const params = new URLSearchParams(window.location.search);
+  const embedded = window.self !== window.top || params.get('embed') === '1';
+  const officialHome = siteBase.replace(/\/$/, '');
 
   // Eseguito in head prima dei CSS: niente duplicazione del menu nell'iframe.
   document.documentElement.classList.add(embedded ? 'is-embedded' : 'is-standalone');
   const root = scriptURL ? new URL('../', scriptURL) : null;
+
+  function officialDestination(page) {
+    return page.key === 'home' ? officialHome : new URL(page.key, siteBase).href;
+  }
 
   function createHeader(header) {
     if (!root || !header) return;
@@ -29,8 +34,8 @@
     };
     const inner = el('div','standalone-header-inner');
     const brand = el('a','standalone-brand');
-    brand.href = new URL('index.html',root).href;
-    brand.setAttribute('aria-label','Mon Rêve Bar – Home');
+    brand.href = officialDestination(pages[0]);
+    brand.setAttribute('aria-label','Mon Rêve Bar – Home del sito ufficiale');
     const logo = el('img');
     logo.src = new URL('assets/images/logo/logo-trasparente.png',root).href;
     logo.alt = '';
@@ -51,7 +56,8 @@
     nav.setAttribute('aria-label','Navigazione principale');
     pages.forEach(page => {
       const link = el('a',null,page.label);
-      link.href = new URL(page.html,root).href;
+      link.href = officialDestination(page);
+      if(page.key === 'home') link.setAttribute('aria-label','Home del sito ufficiale');
       if (page.key === current) link.setAttribute('aria-current','page');
       nav.append(link);
     });
@@ -81,17 +87,19 @@
     document.querySelectorAll('a[data-site-page]').forEach(link => {
       const page = pages.find(entry=>entry.key===link.dataset.sitePage);
       if (!page) return;
-      if (!embedded) {
+      // Solo i quattro collegamenti alle categorie conservano la pagina HTML
+      // e il frammento di destinazione; ogni altro link porta al sito ufficiale.
+      if (!link.hasAttribute('data-site-section')) {
+        link.setAttribute('href',officialDestination(page));
+      }
+      if (embedded) {
+        // Il sandbox di Google Sites non consente la navigazione _top.
+        link.setAttribute('target','_blank');
+        link.setAttribute('rel','noopener noreferrer');
+      } else {
         link.removeAttribute('target');
         link.removeAttribute('rel');
-        return;
       }
-      // L'iframe non consente _top; le categorie mantengono gli anchor GitHub.
-      if (!link.hasAttribute('data-site-section')) {
-        link.setAttribute('href',new URL(page.key,siteBase).href);
-      }
-      link.setAttribute('target','_blank');
-      link.setAttribute('rel','noopener noreferrer');
     });
   }
   if(document.readyState==='loading') document.addEventListener('DOMContentLoaded',init,{once:true});
