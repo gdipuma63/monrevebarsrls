@@ -1,5 +1,5 @@
 # Mon Rêve 2.0 – Regole grafiche e tecniche
-Versione 0.4.0 – sperimentale.
+Versione 0.4.2 – sperimentale.
 
 ## Regola d'oro: responsive
 - Approccio mobile-first, griglie fluide e breakpoint dipendenti dal contenuto.
@@ -115,3 +115,16 @@ Versione 0.4.0 – sperimentale.
 - Aggiornati i due pulsanti Dove siamo nel progetto GitHub sperimentale, con apertura in nuova scheda coerente con l’iframe Google Sites; nessuna modifica al menu nativo o al sito pubblicato Google Sites.
 - URL di prova https://gdipuma63.github.io/monrevebarsrls/pages/dove-siamo.html
 - Testare mappa e indicazioni, contatti e layout in desktop/tablet/smartphone e Google Sites.
+
+## Revisione 0.4.1 – Rifiniture Dove siamo
+- Icone vettoriali decorative locali in tinta oro per i trasporti; icone cornetta e busta a fianco delle etichette dei pulsanti, WhatsApp con risorsa originale.
+- Griglia dei contatti a tre pulsanti uguali sopra 32rem, una colonna sotto; nessun numero ripetuto fuori dal footer.
+- Nell’URL della mappa incorporata sostituito il selettore della vista satellitare con quello della vista stradale; resa effettiva da verificare in GitHub Pages. I link esterni rimangono identici.
+- Solo in Dove siamo, location.css nasconde .footer-write (sia nel fallback sia nel componente caricato dinamicamente), lasciando Seguici, contatti e dati fiscali. Nessun cambiamento a Home, Chi siamo o footer condiviso.
+
+## Revisione 0.4.2 – Interattività condivisa
+- common.css contiene le regole comuni, con durata 250ms, sollevamento 2px, ombra e feedback a pressione. La classe .button applica automaticamente gli effetti anche alle nuove pagine.
+- I CSS specifici definiscono --interactive-hover-bg quando serve una tonalità diversa; non duplicano regole hover/transizioni. Schede menù e immagini mantengono lo zoom leggero su mouse; collegamenti testuali e footer ricevono effetti più discreti.
+- Hover solo su dispositivi con puntatore preciso e supporto hover; touch con feedback :active. Rispetto di prefers-reduced-motion, mantenimento focus visibile e angoli retti. Nessun movimento continuo, nessuna libreria aggiunta.
+- Aggiornati riferimenti CSS in tutte le pagine. La v0.4.2 include le rifiniture della v0.4.1 e può essere caricata direttamente dopo la v0.4.0.
+- Verificare su desktop, tablet e smartphone; mappa stradale e rendering da collaudare dopo la pubblicazione.

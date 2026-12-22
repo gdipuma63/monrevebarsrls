@@ -8,10 +8,10 @@
 .hero .button{margin-top:.3rem}
 .hero-media{position:relative;min-width:0;min-height:0;background:#23191b}
 .hero-media video{width:100%;height:auto;aspect-ratio:16/9;object-fit:contain}
-.video-toggle{position:absolute;top:.85rem;right:.85rem;z-index:1;max-width:calc(100% - 1.7rem);padding:.6rem .9rem;min-height:44px;border:1px solid rgba(255,255,255,.5);background:#22151ce6;color:white;font-size:.85rem}
+.video-toggle{position:absolute;top:.85rem;right:.85rem;z-index:1;max-width:calc(100% - 1.7rem);padding:.6rem .9rem;min-height:44px;border:1px solid rgba(255,255,255,.5);background:#22151ce6;color:white;font-size:.85rem;--interactive-hover-bg:#483139}
 .menu-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(.65rem,2vw,1.25rem)}
-.menu-card{display:flex;flex-direction:column;overflow:hidden;background:#fffaf0;border:1px solid #e3d6c9;transition:transform .25s,box-shadow .25s}
-.menu-card-media{position:relative;flex:none;overflow:hidden;aspect-ratio:4/4.6}.menu-card img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center;transition:transform .3s}
+.menu-card{display:flex;flex-direction:column;overflow:hidden;background:#fffaf0;border:1px solid #e3d6c9}
+.menu-card-media{position:relative;flex:none;overflow:hidden;aspect-ratio:4/4.6}.menu-card img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center}
 .menu-card-copy{display:flex;flex:1;align-items:center;justify-content:space-between;gap:.4rem;padding:clamp(.75rem,2vw,1.25rem);color:var(--burgundy)}
 .menu-card h3{font-size:clamp(1.05rem,2vw,1.65rem);overflow-wrap:anywhere}
 .menu-card-copy span{color:#946d24;font-size:1.2rem}
@@ -25,13 +25,11 @@
 .social-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:.5rem;max-width:56rem;margin:auto}
 .social-grid img{width:100%;aspect-ratio:1;object-fit:cover}
 .social-links{display:flex;justify-content:center;flex-wrap:wrap;gap:.6rem;margin-top:1.5rem}
-.social-links a{display:inline-flex;align-items:center;justify-content:center;gap:.55rem;border:1px solid #c5b5a8;padding:.7rem 1rem;min-height:48px;font-weight:600;color:var(--burgundy);font-size:.9rem}
-.social-links a:hover{background:#e9dfd3}
+.social-links a{display:inline-flex;align-items:center;justify-content:center;gap:.55rem;border:1px solid #c5b5a8;padding:.7rem 1rem;min-height:48px;font-weight:600;color:var(--burgundy);font-size:.9rem;--interactive-hover-bg:#e9dfd3}
 .visit{display:flex;flex-direction:column;align-items:flex-start;gap:1.5rem;background:var(--burgundy);color:var(--ivory);padding:clamp(2rem,5vw,4.5rem) var(--gutter)}
 .visit h2{font-size:clamp(2rem,4vw,3.5rem);margin:.4rem 0 .75rem}
 .visit .eyebrow{color:#ead080}
 .visit-actions{display:flex;flex-wrap:wrap;gap:.7rem}
-@media(hover:hover) and (pointer:fine){.menu-card:hover{transform:translateY(-4px);box-shadow:0 12px 25px #361f2515}.menu-card:hover img{transform:scale(1.025)}}
 
 /* Icone social definite in common.css, condivise con il footer. */
 .menu-section,.social-section{padding-block:clamp(3rem,5vw,4.75rem)}

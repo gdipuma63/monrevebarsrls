@@ -18,12 +18,17 @@
 .map-frame iframe{display:block;border:0;width:100%;height:clamp(300px,38vw,460px)}
 .location-contact{background:#ede2d3}
 .location-contact .section{padding-block:clamp(2.5rem,5vw,4rem)}
-.location-contact-actions{display:flex;flex-wrap:wrap;justify-content:center;gap:.75rem}
-.location-contact-actions .button{min-width:9rem}
-.location-button-dark{color:var(--ivory);background:var(--burgundy)}
-.location-button-dark:hover{background:#533139}
-.location-button-outline{color:var(--burgundy);border-color:#9c7943}
-.location-button-outline:hover{background:#f8f3e9}
+.location-contact-actions{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:.75rem;max-width:34rem;margin-inline:auto}
+.location-contact-actions .button{width:100%;min-width:0;padding-inline:.65rem;gap:.65rem;min-height:54px}
+.location-button-dark{color:var(--ivory);background:var(--burgundy);--interactive-hover-bg:#533139}
+.location-button-outline{color:var(--burgundy);border-color:#9c7943;--interactive-hover-bg:#f8f3e9}
 @media(min-width:40rem){.arrival-grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
 @media(min-width:48rem){.map-header{flex-direction:row;align-items:center}}
 @media(max-width:32rem){.location-hero .button,.location-contact-actions .button{width:100%}.map-header{align-items:center;text-align:center}}
+
+/* Pittogrammi decorativi in tinta con la palette e pulsanti di pari larghezza. */
+.arrival-icon{display:block;width:2.55rem;height:2.55rem;margin:0 auto .65rem;color:#96722e}
+.contact-icon{display:block;width:1.5rem;height:1.5rem;flex:none}
+body[data-page="dove-siamo"] .site-footer .footer-write{display:none}
+body[data-page="dove-siamo"] .site-footer .footer-follow{margin-bottom:0}
+@media(max-width:32rem){.location-contact-actions{grid-template-columns:minmax(0,1fr);max-width:24rem}}

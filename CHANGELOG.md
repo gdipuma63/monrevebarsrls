@@ -1,5 +1,17 @@
 # Changelog
 
+## 0.4.2 – Animazioni e interattività condivise
+- Centralizzate in common.css le transizioni dei pulsanti, schede menù, social, collegamenti editoriali e comandi video/mappa.
+- Hover su mouse con sollevamento 2px, ombra leggera, variazione cromatica e piccolo movimento icone; feedback alla pressione e rispetto della preferenza di movimento ridotto.
+- I CSS specifici conservano solo i colori contestuali e la struttura grafica. Aggiornati i riferimenti con versione per tutte le pagine.
+- Pacchetto cumulativo con tutte le modifiche v0.4.1, installabile anche partendo da v0.4.0. Testi, immagini, link e footer comune invariati.
+
+## 0.4.1 – Perfezionamento grafico e funzionale di Dove siamo
+- Pittogrammi oro per treno, tram e auto; cornetta e busta sui pulsanti di contatto, mantenendo l’icona WhatsApp originale.
+- Tre pulsanti di pari larghezza su schermi ampi, in colonna su smartphone; nessun numero aggiunto sotto Chiamaci.
+- Richiesta modalità stradale nell’iframe Google Maps (da verificare sul sito pubblicato); collegamento Ottieni indicazioni e destinazione invariati.
+- Blocco Scrivici nascosto nel footer della sola pagina Dove siamo tramite CSS locale; contatti e tre social invariati.
+
 ## 0.4.0 – Nuova pagina Dove siamo
 - Creata pagina responsive con Foto1.jpg originale dell’ingresso, indirizzo, indicazioni stradali, riferimenti a treno e tram, telefono, WhatsApp ed e-mail.
 - Mappa Google Maps originale caricata solo su richiesta, con collegamento esterno utilizzabile anche senza JavaScript.
