@@ -1,5 +1,5 @@
 # Mon Rêve 2.0 – Regole grafiche e tecniche
-Versione 0.2.10 – sperimentale.
+Versione 0.2.12 – sperimentale.
 
 ## Regola d'oro: responsive
 - Approccio mobile-first, griglie fluide e breakpoint dipendenti dal contenuto.
@@ -62,3 +62,9 @@ Versione 0.2.10 – sperimentale.
 - Il blocco .footer-follow contiene titolo Seguici e tre social affiancati; .footer-write contiene titolo Scrivici e WhatsApp in tutte le pagine.
 - Il marker data-page="home" nasconde l’intero blocco promozionale (.footer-other-only) nella Home.
 - Icone centrate con etichette sotto e ritorno a capo se necessario.
+
+## Revisione 0.2.11 – Azioni della Home
+- La sezione Vieni a trovarci contiene solo il pulsante Dove siamo; WhatsApp rimane nel footer comune sotto Scrivici.
+
+## Revisione 0.2.12 – Icona geografica
+- Il pulsante Dove siamo utilizza il pittogramma mappamondo .icon-globe nel CSS comune, decorativo e in currentColor.

@@ -1,5 +1,13 @@
 # Changelog
 
+## 0.2.12 – Icona mappamondo
+- Sostituita la freccia del pulsante Dove siamo con un mappamondo monocromatico CSS, senza modificare il collegamento.
+- Incluse le modifiche della 0.2.11.
+
+## 0.2.11 – Eliminazione duplicazione WhatsApp
+- Rimosso il pulsante WhatsApp dalla sezione «Vieni a trovarci»: resta «Dove siamo».
+- Mantenuto il collegamento WhatsApp sotto «Scrivici» nel footer comune, invariato.
+
 ## 0.2.10 – Separazione social e WhatsApp nel footer
 - Nelle sottopagine: «Seguici» sopra Facebook, Instagram e TikTok; «Scrivici» sotto il blocco social e sopra WhatsApp.
 - Nella Home resta soltanto il blocco «Scrivici».

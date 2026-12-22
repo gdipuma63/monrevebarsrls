@@ -34,8 +34,6 @@
 @media(hover:hover) and (pointer:fine){.menu-card:hover{transform:translateY(-4px);box-shadow:0 12px 25px #361f2515}.menu-card:hover img{transform:scale(1.025)}}
 
 /* Icone social definite in common.css, condivise con il footer. */
-.button-whatsapp{border-color:#e4cc7b;color:var(--ivory);gap:.55rem}
-.button-whatsapp:hover{background:#f8f3e9;color:var(--burgundy)}
 .menu-section,.social-section{padding-block:clamp(3rem,5vw,4.75rem)}
 @media(prefers-reduced-motion:no-preference){
  .section-heading.is-entering{animation:subtle-entry .45s ease-out both}
