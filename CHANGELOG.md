@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.3.3 – Perfezionamento sezioni proposte e impegno
+- Aggiunta Foto2.jpg originale del bancone sopra i due blocchi editoriali, centrata e senza ritaglio.
+- Linee divisorie dorate sopra le intestazioni, in continuità con la storia del locale; pulsante dorato Scopri il menù al posto del collegamento testuale.
+- Testi, date, destinazione del collegamento, Home e footer invariati. Collaudo grafico dopo il deployment.
+
 ## 0.3.2 – Recupero dei contenuti originali di Chi siamo
 - Introduzione concordata con l’utente; recuperate storia (2015 e 2017), descrizione degli ambienti, missione, proposte e impegno dal sito Google Sites originale del 22/12/2026.
 - Nuova sezione storia e due blocchi editoriali per proposte e impegno; mantenute fotografie e griglia della 0.3.1.

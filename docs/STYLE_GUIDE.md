@@ -1,5 +1,5 @@
 # Mon Rêve 2.0 – Regole grafiche e tecniche
-Versione 0.3.2 – sperimentale.
+Versione 0.3.3 – sperimentale.
 
 ## Regola d'oro: responsive
 - Approccio mobile-first, griglie fluide e breakpoint dipendenti dal contenuto.
@@ -93,3 +93,9 @@ Versione 0.3.2 – sperimentale.
 - La griglia della storia e dei contenuti editoriali è a una colonna sotto 48rem, due da 48rem.
 - Homepage e footer invariati. Nessun aggiornamento del sito Google Sites originale eseguito.
 - Analisi preliminare delle altre pagine pubblicate: Dove siamo contiene mappa incorporata del Mon Rêve e invito a contattare il locale su WhatsApp. Le quattro pagine Colazione, Pranzo, Cocktails, Dolci e Dessert mostrano banner, titolo e footer, senza un elenco di prodotti visibile. Valutare pagina Menù unica con sezioni ancorate; non modificare navigazione prima dell’approvazione.
+
+## Revisione 0.3.3 – Proposte e impegno
+- Foto2.jpg originale dalla cartella Foto per gif locale, in assets/images/locale/bancone-panoramica.jpg: dimensioni native 679×393, larghezza fluida e massimo 54rem, immagine centrata senza ritagli né deformazioni.
+- I due blocchi mantengono le colonne da 48rem e si dispongono verticalmente sotto tale soglia. Linee oro sopra i titoli come nella sezione storia.
+- Il pulsante Scopri il menù usa il CSS comune e conserva provvisoriamente il link ../index.html#menu, fino alla realizzazione della pagina unificata.
+- Testi, date, Home, footer e navigazione Google Sites invariati. Ricollaudare su desktop, tablet e smartphone.
