@@ -1,5 +1,5 @@
 # Mon Rêve 2.0 – Regole grafiche e tecniche
-Versione 0.2.0 – sperimentale.
+Versione 0.2.1 – sperimentale.
 
 ## Regola d'oro: responsive
 - Approccio mobile-first, griglie fluide e breakpoint dipendenti dal contenuto.
@@ -13,3 +13,10 @@ Versione 0.2.0 – sperimentale.
 - Colori: bordeaux #361f25, oro #d4af37, avorio #f8f3e9, antracite #292522 (proposta da collaudare).
 - I link esistenti alle sottopagine e ai social aprono una nuova scheda per evitare il problema della navigazione annidata dentro l'iframe.
 - Le pagine restano sperimentali (noindex non equivale a protezione). Verificare hosting definitivo e funzionamento effettivo in Google Sites prima del rilascio.
+
+## Revisione 0.2.1
+- Menù: una colonna sotto 23rem, due fino a 60rem, quattro da 60rem.
+- Video 16:9 senza ritaglio; introduzione con spazi più compatti sui monitor.
+- Pittogrammi decorativi accanto ai nomi dei social, senza librerie esterne.
+- Animazioni facoltative con rispetto delle preferenze di movimento.
+- Verifiche grafiche della 0.2.0 su Chrome: 320, 420, 768, 1024 e 1920 px. La 0.2.1 richiede ricollaudo, così come i link e l'iframe Google Sites.

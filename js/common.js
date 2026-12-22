@@ -19,3 +19,15 @@ if (video && toggle) {
   if (!reduced.matches) video.play().catch(update);
   update();
 }
+
+// Animazione facoltativa, solo al primo ingresso di ogni intestazione.
+if ('IntersectionObserver' in window && !matchMedia('(prefers-reduced-motion: reduce)').matches) {
+  const observer = new IntersectionObserver((entries) => {
+    entries.forEach((entry) => {
+      if (!entry.isIntersecting) return;
+      entry.target.classList.add('is-entering');
+      observer.unobserve(entry.target);
+    });
+  }, { threshold: 0.15 });
+  document.querySelectorAll('.section-heading').forEach((heading) => observer.observe(heading));
+}

@@ -1,5 +1,13 @@
 # Changelog
 
+## 0.2.1 – Perfezionamento grafico e responsive
+- Hero più compatta e video intero in rapporto 16:9.
+- Due colonne del menù anche sul tablet verticale.
+- Uniformazione delle immagini e contenimento della cornice della foto pranzo.
+- Pittogrammi social e contatti, animazione leggera delle intestazioni.
+- Nessuna modifica alle risorse multimediali o ai collegamenti esistenti.
+- Ricollaudo visivo da effettuare dopo la pubblicazione.
+
 ## 0.2.0 – Home sperimentale
 - Nuovo layout mobile-first, basato sul logo bordeaux e oro.
 - Video originale ottimizzato, con fallback e controllo pausa.
