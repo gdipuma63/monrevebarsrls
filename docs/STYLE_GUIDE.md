@@ -147,3 +147,11 @@ Versione 0.4.6 – sperimentale.
 ## Revisione 0.4.6 – Cornici fotografiche
 - Usare la classe media-frame, definita in common.css, per foto e video o per la scheda che li contiene (una sola cornice per elemento). Colore --media-frame-color: oro #d4af37 all’80% di opacità, bordo 1px, angoli retti.
 - Escludere loghi, icone, mappe e pulsanti non fotografici; non duplicare bordi nelle regole locali. Conservare le proporzioni e gli effetti di interazione; collaudare su desktop e smartphone.
+
+## Revisione 0.4.7 – Contrasto contestuale delle cornici
+- Su sfondo chiaro, --media-frame-color usa --media-frame-antique (#98712e); nelle sezioni .hero e .page-hero bordeaux usa --media-frame-gold (#d4af37cc). Aggiungere eventuali future sezioni scure alla regola contestuale condivisa.
+- Spessore 1px, angoli retti e assenza di ombra permanente invariati.
+
+## Revisione 0.4.8 – Spessore contestuale delle cornici
+- La variabile --media-frame-width vale 2px per le sezioni chiare e 1px per .hero e .page-hero bordeaux. Il valore viene ereditato insieme al colore contestuale.
+- Stessa classe media-frame, angoli retti, senza ombra permanente.

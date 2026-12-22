@@ -1,5 +1,15 @@
 # Changelog
 
+## 0.4.8 – Spessore contestuale delle cornici fotografiche
+- Aumentata a 2px la cornice oro antico sulle sezioni chiare, mantenendo 1px sulle hero bordeaux.
+- Spessore e colore ereditari centralizzati in common.css; angoli retti e assenza di ombra permanente invariati.
+- Pacchetto cumulativo con v0.4.7, installabile anche dalla v0.4.6.
+
+## 0.4.7 – Contrasto delle cornici fotografiche
+- Cornice oro antico opaca (#98712e) nelle sezioni chiare; mantenuto l’oro attenuato della v0.4.6 nelle sezioni hero bordeaux.
+- Colori centralizzati in common.css mediante variabili CSS ereditarie; spessore di 1px, angoli retti e tutte le applicazioni precedenti invariati.
+- Aggiornati i riferimenti al CSS comune; resa visiva da collaudare dopo la pubblicazione.
+
 ## 0.4.6 – Centralizzazione delle cornici fotografiche
 - Introdotta la classe comune media-frame con bordo oro attenuato da 1px, angoli retti e senza ombra permanente.
 - Applicata a video, fotografie editoriali, immagini social e schede fotografiche delle tre pagine; esclusi loghi, icone, mappa e pulsanti non fotografici.
