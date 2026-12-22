@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.4.3 – Eliminazione sottolineature dei collegamenti
+- Rimossi dal CSS comune le sottolineature dei link del footer e il bordo inferiore dei collegamenti testuali.
+- Tutti i link ereditano la regola comune senza sottolineatura, anche nelle nuove pagine. Conservati effetti hover, focus visibile, divisori strutturali e destinazioni.
+- Aggiornati i riferimenti common.css in tutte le pagine; nessuna modifica a contenuti, componenti, JavaScript o CSS specifici.
+
 ## 0.4.2 – Animazioni e interattività condivise
 - Centralizzate in common.css le transizioni dei pulsanti, schede menù, social, collegamenti editoriali e comandi video/mappa.
 - Hover su mouse con sollevamento 2px, ombra leggera, variazione cromatica e piccolo movimento icone; feedback alla pressione e rispetto della preferenza di movimento ridotto.

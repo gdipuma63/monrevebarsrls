@@ -1,5 +1,5 @@
 # Mon Rêve 2.0 – Regole grafiche e tecniche
-Versione 0.4.2 – sperimentale.
+Versione 0.4.3 – sperimentale.
 
 ## Regola d'oro: responsive
 - Approccio mobile-first, griglie fluide e breakpoint dipendenti dal contenuto.
@@ -128,3 +128,8 @@ Versione 0.4.2 – sperimentale.
 - Hover solo su dispositivi con puntatore preciso e supporto hover; touch con feedback :active. Rispetto di prefers-reduced-motion, mantenimento focus visibile e angoli retti. Nessun movimento continuo, nessuna libreria aggiunta.
 - Aggiornati riferimenti CSS in tutte le pagine. La v0.4.2 include le rifiniture della v0.4.1 e può essere caricata direttamente dopo la v0.4.0.
 - Verificare su desktop, tablet e smartphone; mappa stradale e rendering da collaudare dopo la pubblicazione.
+
+## Revisione 0.4.3 – Collegamenti senza sottolineature
+- Tutti i collegamenti usano la regola a{color:inherit;text-decoration:none} in common.css, senza eccezioni locali. Non aggiungere sottolineature né bordi inferiori decorativi ai link nelle nuove pagine.
+- Conservare le animazioni, i cambi cromatici al passaggio del mouse, il focus visibile da tastiera e i divisori strutturali.
+- Ricollaudare la resa visiva dopo la pubblicazione.
