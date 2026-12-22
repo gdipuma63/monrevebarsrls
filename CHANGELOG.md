@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.2.2 – Correzione fotografia Pranzo
+- Utilizzata la fotografia originale Pranzo/Pranzo3.png, ottimizzata WebP senza deformazione.
+- Eliminato l’ingrandimento specifico della foto Pranzo; tutte le schede utilizzano un contenitore a proporzioni fisse e object-fit: cover.
+- Nessuna modifica alle griglie responsive, al video o alla navigazione.
+
 ## 0.2.1 – Perfezionamento grafico e responsive
 - Hero più compatta e video intero in rapporto 16:9.
 - Due colonne del menù anche sul tablet verticale.
