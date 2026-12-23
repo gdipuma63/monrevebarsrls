@@ -246,3 +246,12 @@ Versione 0.5.4 – sperimentale.
 - Sostituire object-fit:cover con object-fit:contain e object-position:center per le sole otto foto del carosello. Conservare il rettangolo 16:9 desktop, 16:10 smartphone; le fasce residue usano --burgundy, identico alla page-hero.
 - Rimuovere frecce e contatore visibile sia da HTML sia da CSS e JavaScript; mantenere controllo di pausa/riproduzione, tastiera, gesto touch e annuncio accessibile delle foto selezionate manualmente.
 - Non modificare foto, gallerie di categoria o layout delle altre sezioni.
+
+## Revisione 0.5.18 – Cornice fotografica adattiva
+- La media-frame va applicata alle singole immagini della hero delle proposte anziché al div .proposal-hero-media. Centrare ogni immagine con dimensioni automatiche e limiti di larghezza/altezza pari all'area disponibile meno i bordi (content-box).
+- Le immagini mantengono le proprie proporzioni; cornice aderente al perimetro in tutti i formati. L'area stabile mantiene le proporzioni 16:9/16:10, il bordeaux e la posizione del controllo di pausa, senza spostare i contenuti sottostanti. JavaScript e altri elementi invariati.
+
+## Revisione 0.5.19 – Fusione fotografica con lo sfondo
+- Per il solo carosello delle proposte rimuovere media-frame dalle slide. Centrare le foto con dimensioni automatiche e limiti 100% per mantenere l'inquadratura originale.
+- Due maschere lineari orizzontale e verticale, unite con mask-composite:intersect, realizzano una sfumatura del 5% per ciascun bordo. Il centro resta opaco e lo sfondo della hero (--burgundy) emerge naturalmente. Fallback senza maschera e senza cornice.
+- Conservare proporzioni dell'area 16:9 desktop e 16:10 smartphone, dissolvenza, controllo e risorse originali. Le altre cornici fotografiche restano invariate.

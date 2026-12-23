@@ -1,5 +1,14 @@
 # Changelog
 
+## 0.5.19 – Fusione delle fotografie con lo sfondo
+- Rimossa la cornice dorata del solo carosello delle proposte. Sfumatura CSS rettangolare lungo i quattro bordi (5% per lato) per fondere le immagini nel bordeaux circostante; centro nitido, senza ritagli geometrici.
+- Fotografie originali, proporzioni, area stabile, dissolvenza, controllo di pausa, gallerie sottostanti e resto del sito invariati. In assenza di supporto alle maschere CSS rimangono foto senza cornice.
+
+## 0.5.18 – Cornice fotografica adattiva del carosello
+- Cornice dorata trasferita dal contenitore alle singole fotografie visualizzate integralmente al centro, senza bande vuote all'interno del bordo e senza deformazioni.
+- Mantenuta l'area stabile 16:9 desktop e 16:10 smartphone per evitare salti di layout durante la dissolvenza. Il pulsante di pausa resta fisso nel suo angolo.
+- Invariate fotografie, rotazione, JavaScript, gallerie sottostanti e resto del sito.
+
 ## 0.5.17 – Carosello con immagini integrali
 - Eliminate le frecce di navigazione e il contatore visibile. Rimane il solo controllo Ferma/Riproduci carosello, con gesti touch e tastiera disponibili.
 - Tutte le fotografie sono centrate e mostrate interamente mediante object-fit:contain, senza ritagli né deformazioni. Lo spazio residuo riprende il bordeaux della sezione.
