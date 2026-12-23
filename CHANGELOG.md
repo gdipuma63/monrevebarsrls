@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.5.10 – Uniformità cromatica della Home
+- Banner animato e hero iniziale condividono il fondo #391E25 tramite la variabile locale --home-intro-bg; eliminato lo stacco di colore fra le due sezioni.
+- Restano invariati il bordeaux generale, le altre sezioni, le risorse multimediali, la navigazione e le pagine interne.
+
 ## 0.5.9 – Rettifica colore laterale dell'intestazione
 - Sostituito #381D24 con #391E25 nel solo banner della Home su indicazione dell'utente. Tutto il resto invariato.
 

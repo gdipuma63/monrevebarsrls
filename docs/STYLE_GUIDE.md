@@ -212,3 +212,7 @@ Versione 0.5.4 – sperimentale.
 
 ## Revisione 0.5.9 – Rettifica colore laterale
 - Colore definitivo del fondo .welcome-banner: #391E25. Sostituisce #381D24; bordeaux generale, contrasto e fusione invariati.
+
+## Revisione 0.5.10 – Fondo continuo della Home
+- La variabile --home-intro-bg (#391E25), definita esclusivamente su body[data-page="home"], è condivisa da .welcome-banner e .hero. Il bordeaux globale --burgundy rimane #361f25; altre sezioni e pagine non cambiano.
+- Per il collaudo mobile nel Chrome DevTools dell’utente usare Responsive, dimensioni desiderate e DPR 1: a DPR 2 è stato osservato un dimezzamento del viewport dell’iframe intermedio Google Sites (188 × 305 anziché 375 × 610). Il DPR 1 ha risolto l’anomalia osservata; su smartphone Android reale la Home era correttamente visualizzata. Non introdurre compensazioni CSS nel sito per questa anomalia di emulazione.
