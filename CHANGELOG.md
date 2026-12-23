@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.5.7 – Uniformità del fondo dell'intestazione
+- Banner sul bordeaux comune; fusione CSS lighten e contrasto 1.09, calibrato sui colori del fondo originale per eliminare i raccordi visibili.
+- GIF e fotogramma statico intatti. Nessun cambiamento a dimensioni, animazioni, controlli, hero o navigazione. Collaudo visivo dopo pubblicazione.
+
 ## 0.5.6 – Intestazione animata della Home
 - Recuperata la GIF originale Benvenuti al Mon Rêve (1036×518), inserita sopra la hero senza modificare il video esistente, i contenuti o la navigazione.
 - Banner centrato e responsive: ritaglio CSS limitato ai margini vuoti; fotogramma finale statico per moto ridotto o animazione fermata. Controllo dedicato per fermare e riprodurre.

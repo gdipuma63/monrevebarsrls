@@ -202,3 +202,7 @@ Versione 0.5.4 – sperimentale.
 - Usare la risorsa originale assets/images/intro/benvenuti-mon-reve.gif e il suo fotogramma conclusivo PNG. Il banner precede la hero; l'immagine conserva le proporzioni con object-fit:cover e ritaglio dei soli margini vuoti. Larghezza massima 1036px, rapporto 3:1 desktop e 4:3 smartphone.
 - js/home-welcome.js gestisce l'alternanza GIF/fotogramma statico, rispetta prefers-reduced-motion e offre un pulsante per fermare/riprodurre. Senza JavaScript è disponibile il fotogramma statico. Il video della hero e la navigazione restano indipendenti.
 - Verificare il ritaglio della scritta per ogni dispositivo, il controllo dell'animazione e l'assenza di modifiche alla chiusura della scheda di categoria della v0.5.5.
+
+## Revisione 0.5.7 – Fondo uniforme del benvenuto
+- .welcome-banner usa var(--burgundy) con isolation:isolate. .welcome-art usa filter:contrast(1.09) e mix-blend-mode:lighten per uniformare i pixel scuri dei margini al fondo comune; il contrasto può incidere lievemente sui toni dorati. L'effetto è limitato al banner e vale anche per il fotogramma statico.
+- Non ricolorare la GIF originale né alterare le dimensioni, i controlli o le altre sezioni. Verificare la resa in browser.

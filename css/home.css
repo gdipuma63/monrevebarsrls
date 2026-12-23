@@ -1,6 +1,7 @@
-/* Benvenuto originale: ritaglio esclusivamente dei margini vuoti. */
-.welcome-banner{position:relative;background:#351a21;overflow:hidden}
-.welcome-art{display:block;width:100%;max-width:1036px;margin-inline:auto;aspect-ratio:3/1;height:auto;object-fit:cover;object-position:center}
+/* Il fondo scuro della GIF confluisce nel bordeaux comune tramite blending.
+   Contrasto calibrato sui pixel dei margini; GIF e fotogramma originali intatti. */
+.welcome-banner{position:relative;background:var(--burgundy);overflow:hidden;isolation:isolate}
+.welcome-art{display:block;width:100%;max-width:1036px;margin-inline:auto;aspect-ratio:3/1;height:auto;object-fit:cover;object-position:center;filter:contrast(1.09);mix-blend-mode:lighten}
 .welcome-toggle{font-size:.8rem}
 @media(max-width:47.999rem){
  .welcome-art{aspect-ratio:4/3}
