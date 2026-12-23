@@ -11,9 +11,10 @@
   <link rel="icon" href="../assets/images/logo/logo-principale.png">
   <link rel="stylesheet" href="../css/common.css?v=0.5.3">
   <link rel="stylesheet" href="../css/pages.css?v=0.5.14">
-  <link rel="stylesheet" href="../css/proposte.css?v=0.5.3">
+  <link rel="stylesheet" href="../css/proposte.css?v=0.5.16">
   <script src="../js/common.js?v=0.2.5" defer></script>
   <script src="../js/section-nav.js?v=0.5.1" defer></script>
+  <script src="../js/proposal-carousel.js?v=0.5.16" defer></script>
 </head>
 <body data-page="proposte">
   <header class="standalone-header" data-site-header></header>
@@ -25,8 +26,22 @@
           <h1 id="page-title">Un sogno<br class="wide-break"> <em>di sapori.</em></h1>
           <p>Dalla colazione all'aperitivo, dal pranzo a una pausa dolce. Scopri il gusto di ogni momento al Mon Rêve.</p>
         </div>
-        <div class="proposal-hero-media media-frame">
-          <img src="../assets/images/proposte/piatto-conviviale.png" width="802" height="796" alt="Tagliere con specialità salate da condividere" fetchpriority="high">
+        <div class="proposal-hero-media media-frame" data-proposal-carousel role="region" aria-roledescription="carosello" aria-label="Le specialità del Mon Rêve">
+          <img class="carousel-slide is-active" src="../assets/images/colazione/colazione-02.webp" width="755" height="723" alt="Colazione: cappuccino con decorazione di cacao" style="object-position:center 52%" fetchpriority="high">
+          <img class="carousel-slide" src="../assets/images/colazione/colazione-01.webp" width="756" height="589" alt="Colazione: vassoi di prodotti da forno" style="object-position:center 50%" decoding="async" hidden aria-hidden="true">
+          <img class="carousel-slide" src="../assets/images/pranzo/pranzo-05.webp" width="1106" height="960" alt="Pranzo: panini farciti su un tagliere" style="object-position:center 56%" decoding="async" hidden aria-hidden="true">
+          <img class="carousel-slide" src="../assets/images/pranzo/pranzo-09.webp" width="927" height="756" alt="Pranzo: tagliere di specialità e verdure grigliate" style="object-position:center 50%" decoding="async" hidden aria-hidden="true">
+          <img class="carousel-slide" src="../assets/images/cocktails/cocktail-09.webp" width="768" height="960" alt="Cocktails: drink rosso con melagrana" style="object-position:center 69%" decoding="async" hidden aria-hidden="true">
+          <img class="carousel-slide" src="../assets/images/cocktails/cocktail-10.webp" width="864" height="1152" alt="Cocktails: drink verde con foglie di menta" style="object-position:center 57%" decoding="async" hidden aria-hidden="true">
+          <img class="carousel-slide" src="../assets/images/dessert/torta-03.webp" width="718" height="710" alt="Dolci e dessert: torta al cioccolato a fette" style="object-position:center 58%" decoding="async" hidden aria-hidden="true">
+          <img class="carousel-slide" src="../assets/images/dessert/coppa-02.webp" width="1120" height="1400" alt="Dolci e dessert: coppa con panna e guarnizione" style="object-position:center 36%" decoding="async" hidden aria-hidden="true">
+          <div class="carousel-controls" hidden>
+            <button type="button" class="carousel-toggle" data-carousel-toggle>Ferma carosello</button>
+            <button type="button" class="carousel-arrow carousel-prev" data-carousel-prev aria-label="Fotografia precedente"><span aria-hidden="true">‹</span></button>
+            <button type="button" class="carousel-arrow carousel-next" data-carousel-next aria-label="Fotografia successiva"><span aria-hidden="true">›</span></button>
+            <span class="carousel-count" data-carousel-count aria-hidden="true">1 / 8</span>
+            <span class="carousel-announcement" data-carousel-announcement aria-live="polite" aria-atomic="true"></span>
+          </div>
         </div>
       </div>
     </section>

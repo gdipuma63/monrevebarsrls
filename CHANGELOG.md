@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.5.16 – Carosello fotografico delle proposte
+- Sostituita la foto fissa della hero con otto fotografie rappresentative (due per ciascuna delle quattro categorie), già caricate nell'archivio v0.5.15.
+- Dissolvenza, rotazione ogni 5 secondi, pausa/riproduzione, frecce, contatore e gesto orizzontale su touch. Mantenute le dimensioni originali, cornice dorata e layout responsive.
+- Home, altre pagine, gallerie sottostanti, link e risorse fotografiche invariati.
+
 ## 0.5.15 – Ampliamento archivio fotografico
 - Aggiunte 40 nuove fotografie ottimizzate WebP nelle cinque cartelle tematiche esistenti, senza sovrascrivere risorse. Escluse 20 fotografie già presenti, incluse varianti di ritaglio.
 - Inventario in docs/RISORSE_FOTOGRAFICHE_v0.5.15.md. HTML, CSS, JavaScript, immagini esistenti e navigazione invariati.

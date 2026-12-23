@@ -235,3 +235,9 @@ Versione 0.5.4 – sperimentale.
 ## Revisione 0.5.14 – Gerarchia delle etichette interne
 - Racchiudere il nome della pagina nella classe eyebrow-page-name all’interno della sola etichetta della page-hero e mantenere il br prima di Mon Rêve Cafè - Palermo. La regola centralizzata in pages.css usa font-size:clamp(.95rem,1.15vw,1.1rem) e line-height:1.35.
 - Seconda riga, peso, colore, spaziatura dei caratteri, Home e altri elementi invariati. Consentire il ritorno a capo naturale se necessario su viewport stretti.
+
+## Revisione 0.5.16 – Carosello delle proposte
+- Nella sola hero di Le nostre proposte mantenere .proposal-hero-media con proporzioni 16:9 desktop, 16:10 smartphone; otto foto dell'archivio v0.5.15, due per categoria, in ordine Colazione, Pranzo, Cocktails, Dolci e Dessert.
+- Le foto riempiono la cornice senza deformazioni (object-fit:cover), con posizione verticale calibrata per singolo soggetto. Nessuna modifica alle risorse.
+- js/proposal-carousel.js: cambio automatico ogni 5 secondi, dissolvenza, pausa/riproduzione, frecce, contatore, tastiera e gesto orizzontale su touch. Lo scroll verticale è nativo. Rispettare prefers-reduced-motion; sospendere rotazione con mouse sopra, fuori vista o scheda nascosta. Navigazione manuale ferma la rotazione finché non viene riattivata.
+- Senza JS rimane la prima fotografia; le foto non caricate vengono escluse. Verificare su desktop e smartphone: layout stabile, ritagli e navigazione.
