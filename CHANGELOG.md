@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.5.21 – Carosello degli ambienti in Dove siamo
+- Sostituita la fotografia fissa con cinque immagini del locale: ingresso, dehors, sala, bancone e vetrina, già presenti nell'archivio. L'ingresso resta la prima foto.
+- Riutilizzati lo stile del carosello delle proposte (css/proposte.css v0.5.20) e lo script esistente (js/proposal-carousel.js v0.5.17): foto intere, bordi sfumati, dissolvenza, rotazione ogni 5 secondi, pulsante compatto sotto al centro, gesto touch e tastiera.
+- Mappa, indicazioni, contatti, navigazione e altre pagine invariati; nessun nuovo asset.
+
 ## 0.5.20 – Controllo carosello centrato e compatto
 - Spostato il pulsante Ferma/Riproduci sotto le fotografie, centrato e senza sovrapposizioni. Altezza visiva minima 28 px, area interattiva estesa a 44 px.
 - L'area fotografica conserva proporzioni e fusione della v0.5.19; una fascia di controllo stabile evita variazioni durante la rotazione. JavaScript, immagini e resto del sito invariati.

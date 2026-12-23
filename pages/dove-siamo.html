@@ -11,9 +11,11 @@
   <link rel="icon" href="../assets/images/logo/logo-principale.png">
   <link rel="stylesheet" href="../css/common.css?v=0.5.3">
   <link rel="stylesheet" href="../css/pages.css?v=0.5.14">
+  <link rel="stylesheet" href="../css/proposte.css?v=0.5.20">
   <link rel="stylesheet" href="../css/location.css?v=0.4.2">
   <script src="../js/common.js?v=0.2.5" defer></script>
   <script src="../js/location.js?v=0.4.1" defer></script>
+  <script src="../js/proposal-carousel.js?v=0.5.17" defer></script>
 </head>
 <body data-page="dove-siamo">
   <header class="standalone-header" data-site-header></header>
@@ -28,7 +30,19 @@
             <a class="button button-gold" href="https://www.google.com/maps/dir//''/data=!4m7!4m6!1m1!4e2!1m2!1m1!1s0x1319ef296b83cf91:0x5e470029fdd3d6f9!3e0" target="_blank" rel="noopener noreferrer">Ottieni indicazioni <span class="icon-globe" aria-hidden="true"></span></a>
           </div>
         </div>
-        <img class="page-hero-image media-frame" src="../assets/images/locale/ingresso-panoramica.jpg" width="679" height="393" alt="Ingresso del Mon Rêve, riconoscibile dall'insegna, dalle vetrine e dalle decorazioni floreali" fetchpriority="high">
+        <div class="proposal-hero-media" data-proposal-carousel role="region" aria-roledescription="carosello" aria-label="Gli ambienti del Mon Rêve">
+          <div class="carousel-stage">
+            <img class="carousel-slide is-active" src="../assets/images/locale/ingresso-panoramica.jpg" width="679" height="393" alt="Ingresso del Mon Rêve, riconoscibile dall’insegna, dalle vetrine e dalle decorazioni floreali" fetchpriority="high">
+            <img class="carousel-slide" src="../assets/images/locale/dehors-panoramica.jpg" width="679" height="393" alt="Tavoli e sedute all’aperto davanti al locale" decoding="async" hidden aria-hidden="true">
+            <img class="carousel-slide" src="../assets/images/locale/panoramica-interno.jpg" width="679" height="393" alt="Panoramica della sala interna con tavoli e decorazioni floreali" decoding="async" hidden aria-hidden="true">
+            <img class="carousel-slide" src="../assets/images/locale/bancone-panoramica.jpg" width="679" height="393" alt="Bancone e ambiente interno del Mon Rêve" decoding="async" hidden aria-hidden="true">
+            <img class="carousel-slide" src="../assets/images/locale/vetrina-bancone.png" width="1024" height="680" alt="Vetrina dei prodotti al bancone del locale" decoding="async" hidden aria-hidden="true">
+          </div>
+          <div class="carousel-controls" hidden>
+            <button type="button" class="carousel-toggle" data-carousel-toggle>Ferma carosello</button>
+            <span class="carousel-announcement" data-carousel-announcement aria-live="polite" aria-atomic="true"></span>
+          </div>
+        </div>
       </div>
     </section>
     <section class="section location-arrival" aria-labelledby="arrival-title">

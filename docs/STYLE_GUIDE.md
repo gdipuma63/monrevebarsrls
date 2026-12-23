@@ -260,3 +260,8 @@ Versione 0.5.4 – sperimentale.
 - Inserire soltanto le slide nel div .carousel-stage, con area stabile 16:9 desktop e 16:10 smartphone; il div .carousel-controls segue l'area fotografica nel flusso, centrato, con 44 px di altezza minima e 4 px di distanza.
 - Pulsante compatto (28 px minimi, .72rem) con pseudo-elemento che amplia la superficie di tocco a 44 px. La fascia non collassa durante il caricamento (controlli inizialmente invisibili). Nessuna sovrapposizione sulle foto.
 - La maschera delle immagini, controllo automatico e tutte le altre componenti rimangono invariati.
+
+## Revisione 0.5.21 – Carosello degli ambienti in Dove siamo
+- Riutilizzare in Dove siamo il markup, foglio css/proposte.css?v=0.5.20 e script js/proposal-carousel.js?v=0.5.17 del carosello delle proposte (le regole relative alle categorie restano inapplicate). Evitare duplicazione di CSS e JS; un solo carosello per pagina.
+- Sequenza: ingresso-panoramica.jpg, dehors-panoramica.jpg, panoramica-interno.jpg, bancone-panoramica.jpg, vetrina-bancone.png. L'ingresso è la prima immagine, anche senza JS. Foto centrate e complete, sfumatura 5%, area stabile responsive e pulsante sotto al centro.
+- Conservare indirizzo, indicazioni, mappa su richiesta, contatti, footer e navigazione.
