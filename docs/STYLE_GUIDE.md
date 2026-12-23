@@ -270,3 +270,8 @@ Versione 0.5.4 – sperimentale.
 - Nella sezione contatti di Dove siamo mantenere i tre pulsanti originali; E-mail apre un pannello in linea, fondo avorio e bordo oro antico, con due collegamenti e un campo di sola lettura selezionabile. Su smartphone le opzioni sono impilate.
 - Gmail si apre su richiesta in una nuova scheda e può richiedere autenticazione. Il collegamento mailto resta disponibile anche senza JS. Non inviare messaggi automaticamente.
 - Gestire aria-expanded, hidden, Escape e messaggi accessibili; mostrare conferma di copia solo dopo esito positivo. In caso di blocco della copia, consentire selezione manuale.
+
+## Revisione 0.5.23 – Semplificazione dei contatti
+- Supera la revisione 0.5.22: mantenere soltanto Chiamaci e WhatsApp nella sezione contatti di Dove siamo. Griglia a due colonne centrata, larghezza massima 24rem; su display fino a 23rem, impilare i pulsanti.
+- Conservare l’indirizzo e-mail come testo selezionabile, senza mailto, nel componente footer e in tutte le copie statiche, con identica spaziatura. Aggiornare i riferimenti al CSS comune.
+- Rimuovere la logica e lo stile del pannello e-mail; lasciare invariata la gestione della mappa.

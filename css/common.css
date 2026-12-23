@@ -60,7 +60,8 @@ h1,h2,h3{font-family:var(--serif);font-weight:400;line-height:1.13}
 .footer-service,.footer-location{font-size:.875rem;color:#e6d9cd;margin-top:.4rem}
 .footer-contact{text-align:center}
 .footer-contact address{font-style:normal;overflow-wrap:anywhere}
-.footer-contact address a{display:block;width:fit-content;max-width:100%;margin-inline:auto;padding:.45rem 0}
+.footer-contact address a,.footer-contact .footer-email{display:block;width:fit-content;max-width:100%;margin-inline:auto;padding:.45rem 0}
+.footer-contact .footer-email{user-select:text}
 .footer-social-links a,.footer-whatsapp,.footer-policies a{display:inline-flex;align-items:center;gap:.3rem;min-height:44px;width:fit-content}
 /* Social: pictogrammi riconoscibili, con etichette sempre leggibili. */
 .footer-social-links a{gap:.5rem;max-width:100%}

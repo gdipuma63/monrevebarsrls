@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.5.23 – Semplificazione dei contatti
+- Rimossi pulsante E-mail, pannello di scelta e relativa logica dalla pagina Dove siamo. Restano Chiamaci e WhatsApp, centrati, di uguale larghezza, impilati sui display più stretti.
+- Indirizzo e-mail conservato come testo selezionabile nel footer condiviso e nelle quattro copie statiche. Nessuna apertura automatica di applicazioni di posta.
+- Caroselli, mappa, navigazione e altri contenuti invariati.
+
 ## 0.5.22 – Opzioni di contatto e-mail
 - In Dove siamo il pulsante E-mail apre un pannello con applicazione di posta, Gmail e copia dell’indirizzo; il collegamento mailto rimane come fallback senza JavaScript.
 - Copia con Clipboard API e fallback alla selezione manuale se il browser blocca la copia. Pannello responsive, chiudibile dal pulsante o da Escape.
