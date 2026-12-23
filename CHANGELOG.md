@@ -1,5 +1,13 @@
 # Changelog
 
+## 0.5.14 – Maggiore evidenza del nome della pagina
+- Prima riga delle tre etichette interne ingrandita in modo responsive (15,2–17,6 px con radice a 16 px); seconda riga invariata (.76rem). Mantenuto il ritorno a capo della v0.5.13.
+- Stile centralizzato in pages.css, con aggiornamento del parametro di cache nelle tre pagine. Home, colori, navigazione e risorse invariati.
+
+## 0.5.13 – Etichette interne su due righe
+- Nelle tre pagine interne, etichetta della pagina sulla prima riga e Mon Rêve Cafè - Palermo sulla seconda mediante ritorno a capo HTML; rimossi i separatori fra le due righe.
+- Home, CSS, colori, navigazione e risorse invariati.
+
 ## 0.5.12 – Etichette identificative delle quattro pagine
 - Aggiornate le etichette introduttive con il nome Mon Rêve Cafè e Palermo secondo le diciture richieste.
 - Titoli principali, grafica, collegamenti e comportamento invariati. Il pacchetto include anche il CSS della v0.5.11 per applicare il controllo GIF compatto se non ancora caricato.

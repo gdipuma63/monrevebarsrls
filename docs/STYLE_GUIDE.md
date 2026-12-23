@@ -227,3 +227,11 @@ Versione 0.5.4 – sperimentale.
 - Le nostre proposte: Le nostre proposte · Mon Rêve Cafè - Palermo.
 - Dove siamo: Dove siamo - Mon Rêve Cafè - Palermo.
 - Conservare la classe eyebrow, la grafia Cafè e i separatori richiesti; testo in maiuscolo tramite CSS esistente. Su schermi piccoli il testo può andare a capo naturalmente.
+
+## Revisione 0.5.13 – Etichette interne su due righe
+- Nelle tre pagine interne, usare il nome della pagina, un ritorno a capo HTML (br) e Mon Rêve Cafè - Palermo nella stessa etichetta eyebrow. Il ritorno a capo sostituisce il separatore fra nome della pagina e marchio.
+- Applicare su desktop e smartphone; consentire eventuali ulteriori ritorni naturali su schermi molto stretti. Home e stili invariati.
+
+## Revisione 0.5.14 – Gerarchia delle etichette interne
+- Racchiudere il nome della pagina nella classe eyebrow-page-name all’interno della sola etichetta della page-hero e mantenere il br prima di Mon Rêve Cafè - Palermo. La regola centralizzata in pages.css usa font-size:clamp(.95rem,1.15vw,1.1rem) e line-height:1.35.
+- Seconda riga, peso, colore, spaziatura dei caratteri, Home e altri elementi invariati. Consentire il ritorno a capo naturale se necessario su viewport stretti.
