@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.5.17 – Carosello con immagini integrali
+- Eliminate le frecce di navigazione e il contatore visibile. Rimane il solo controllo Ferma/Riproduci carosello, con gesti touch e tastiera disponibili.
+- Tutte le fotografie sono centrate e mostrate interamente mediante object-fit:contain, senza ritagli né deformazioni. Lo spazio residuo riprende il bordeaux della sezione.
+- Cornice, dimensioni, intervallo di rotazione, dissolvenza, otto fotografie, gallerie sottostanti e resto del sito invariati.
+
 ## 0.5.16 – Carosello fotografico delle proposte
 - Sostituita la foto fissa della hero con otto fotografie rappresentative (due per ciascuna delle quattro categorie), già caricate nell'archivio v0.5.15.
 - Dissolvenza, rotazione ogni 5 secondi, pausa/riproduzione, frecce, contatore e gesto orizzontale su touch. Mantenute le dimensioni originali, cornice dorata e layout responsive.

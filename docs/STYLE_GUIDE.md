@@ -241,3 +241,8 @@ Versione 0.5.4 – sperimentale.
 - Le foto riempiono la cornice senza deformazioni (object-fit:cover), con posizione verticale calibrata per singolo soggetto. Nessuna modifica alle risorse.
 - js/proposal-carousel.js: cambio automatico ogni 5 secondi, dissolvenza, pausa/riproduzione, frecce, contatore, tastiera e gesto orizzontale su touch. Lo scroll verticale è nativo. Rispettare prefers-reduced-motion; sospendere rotazione con mouse sopra, fuori vista o scheda nascosta. Navigazione manuale ferma la rotazione finché non viene riattivata.
 - Senza JS rimane la prima fotografia; le foto non caricate vengono escluse. Verificare su desktop e smartphone: layout stabile, ritagli e navigazione.
+
+## Revisione 0.5.17 – Carosello con immagini integrali
+- Sostituire object-fit:cover con object-fit:contain e object-position:center per le sole otto foto del carosello. Conservare il rettangolo 16:9 desktop, 16:10 smartphone; le fasce residue usano --burgundy, identico alla page-hero.
+- Rimuovere frecce e contatore visibile sia da HTML sia da CSS e JavaScript; mantenere controllo di pausa/riproduzione, tastiera, gesto touch e annuncio accessibile delle foto selezionate manualmente.
+- Non modificare foto, gallerie di categoria o layout delle altre sezioni.

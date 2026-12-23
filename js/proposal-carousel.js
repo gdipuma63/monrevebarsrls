@@ -6,11 +6,8 @@
   const images = Array.from(carousel.querySelectorAll('.carousel-slide'));
   const controls = carousel.querySelector('.carousel-controls');
   const toggle = carousel.querySelector('[data-carousel-toggle]');
-  const prev = carousel.querySelector('[data-carousel-prev]');
-  const next = carousel.querySelector('[data-carousel-next]');
-  const count = carousel.querySelector('[data-carousel-count]');
   const announcement = carousel.querySelector('[data-carousel-announcement]');
-  if (images.length < 2 || !controls || !toggle || !prev || !next || !count || !announcement) return;
+  if (images.length < 2 || !controls || !toggle || !announcement) return;
   const reduced = window.matchMedia('(prefers-reduced-motion: reduce)');
   let slides = [], index = 0, timer = null;
   let playing = !reduced.matches, hovered = false, inView = true;
@@ -27,8 +24,7 @@
       slide.classList.toggle('is-active', i === index);
       slide.setAttribute('aria-hidden', String(i !== index));
     });
-    count.textContent = (index + 1) + ' / ' + slides.length;
-    if (manual) announcement.textContent = 'Fotografia ' + count.textContent + ': ' + slides[index].alt;
+    if (manual) announcement.textContent = slides[index].alt;
   }
   function setPlaying(value) {
     playing = value;
@@ -58,8 +54,6 @@
     if (slides.length < 2) return;
     controls.hidden = false;
     toggle.addEventListener('click', () => setPlaying(!playing));
-    prev.addEventListener('click', () => manualStep(-1));
-    next.addEventListener('click', () => manualStep(1));
     carousel.addEventListener('keydown', event => {
       if (event.altKey || event.ctrlKey || event.metaKey || event.shiftKey) return;
       if (event.key === 'ArrowLeft' || event.key === 'ArrowRight') {
