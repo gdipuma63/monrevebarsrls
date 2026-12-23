@@ -209,3 +209,6 @@ Versione 0.5.4 – sperimentale.
 
 ## Revisione 0.5.8 – Colore laterale del benvenuto
 - Il fondo dedicato .welcome-banner è #381D24; non modificare --burgundy (#361f25) né le altre sezioni. Fusione e contrasto invariati.
+
+## Revisione 0.5.9 – Rettifica colore laterale
+- Colore definitivo del fondo .welcome-banner: #391E25. Sostituisce #381D24; bordeaux generale, contrasto e fusione invariati.

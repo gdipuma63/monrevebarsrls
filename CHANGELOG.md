@@ -1,5 +1,8 @@
 # Changelog
 
+## 0.5.9 – Rettifica colore laterale dell'intestazione
+- Sostituito #381D24 con #391E25 nel solo banner della Home su indicazione dell'utente. Tutto il resto invariato.
+
 ## 0.5.8 – Colore laterale dell'intestazione
 - Impostato #381D24 come fondo del solo banner animato della Home, su indicazione dell'utente.
 - Mantenuti fusione CSS e contrasto della v0.5.7; bordeaux generale, GIF, dimensioni, animazione e navigazione invariati.
