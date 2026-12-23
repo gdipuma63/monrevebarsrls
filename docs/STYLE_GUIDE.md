@@ -220,3 +220,10 @@ Versione 0.5.4 – sperimentale.
 ## Revisione 0.5.11 – Pulsante GIF compatto su smartphone
 - Sotto 48rem usare .video-toggle.welcome-toggle con specificità superiore allo stile generico del video: altezza minima visiva 32px, font .72rem, padding .3rem .55rem. Estensione verticale del bersaglio di tocco tramite ::after inset:-6px 0, senza modificare il testo o il comportamento.
 - Controllare su smartphone le due etichette (Ferma animazione e Riproduci animazione) e la facilità di tocco; desktop e pulsante del video restano invariati.
+
+## Revisione 0.5.12 – Etichette introduttive
+- Home: Mon Rêve Cafè - Palermo.
+- Chi siamo: Chi siamo - Mon Rêve Cafè - Palermo.
+- Le nostre proposte: Le nostre proposte · Mon Rêve Cafè - Palermo.
+- Dove siamo: Dove siamo - Mon Rêve Cafè - Palermo.
+- Conservare la classe eyebrow, la grafia Cafè e i separatori richiesti; testo in maiuscolo tramite CSS esistente. Su schermi piccoli il testo può andare a capo naturalmente.

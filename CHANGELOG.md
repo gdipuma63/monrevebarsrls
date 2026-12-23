@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.5.12 – Etichette identificative delle quattro pagine
+- Aggiornate le etichette introduttive con il nome Mon Rêve Cafè e Palermo secondo le diciture richieste.
+- Titoli principali, grafica, collegamenti e comportamento invariati. Il pacchetto include anche il CSS della v0.5.11 per applicare il controllo GIF compatto se non ancora caricato.
+
 ## 0.5.11 – Controllo animazione compatto su smartphone
 - Ridotte soltanto le dimensioni visive del pulsante della GIF sotto 48rem: 32px di altezza minima, carattere .72rem e spaziatura interna ridotta. Pseudo-elemento per estendere l’area di tocco a 44px.
 - Desktop, pulsante del video, colori, animazione e navigazione invariati.
