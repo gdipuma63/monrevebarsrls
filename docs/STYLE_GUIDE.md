@@ -197,3 +197,8 @@ Versione 0.5.4 – sperimentale.
 - In modalità autonoma, esclusivamente nella pagina proposte con from=sites, Home e logo intercettano il clic ordinario e invocano window.close(). Se dopo 150 ms la scheda non è chiusa, location.assign() punta alla radice ufficiale. L'href ufficiale resta disponibile per l'apertura manuale.
 - Nessuna azione automatica al caricamento; nessun tentativo di chiudere o pilotare la scheda originale. Il marker è un'indicazione di provenienza, non una garanzia che la scheda Google Sites sia ancora aperta. Altre voci del menu e CTA generali invariati.
 - Collaudo: da Google Sites Home aprire ciascuna categoria, verificare l'anchor e cliccare Home o logo. Se il browser consente la chiusura, deve rimanere la scheda originale. Simulare un blocco e verificare la destinazione di riserva. Provare anche un accesso diretto privo di parametro, clic modificati e smartphone. Il normale ritorno alla Home va mantenuto se il meccanismo sperimentale non è compatibile.
+
+## Revisione 0.5.6 – Benvenuto Home
+- Usare la risorsa originale assets/images/intro/benvenuti-mon-reve.gif e il suo fotogramma conclusivo PNG. Il banner precede la hero; l'immagine conserva le proporzioni con object-fit:cover e ritaglio dei soli margini vuoti. Larghezza massima 1036px, rapporto 3:1 desktop e 4:3 smartphone.
+- js/home-welcome.js gestisce l'alternanza GIF/fotogramma statico, rispetta prefers-reduced-motion e offre un pulsante per fermare/riprodurre. Senza JavaScript è disponibile il fotogramma statico. Il video della hero e la navigazione restano indipendenti.
+- Verificare il ritaglio della scritta per ogni dispositivo, il controllo dell'animazione e l'assenza di modifiche alla chiusura della scheda di categoria della v0.5.5.

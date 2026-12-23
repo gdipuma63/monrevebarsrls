@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.5.6 – Intestazione animata della Home
+- Recuperata la GIF originale Benvenuti al Mon Rêve (1036×518), inserita sopra la hero senza modificare il video esistente, i contenuti o la navigazione.
+- Banner centrato e responsive: ritaglio CSS limitato ai margini vuoti; fotogramma finale statico per moto ridotto o animazione fermata. Controllo dedicato per fermare e riprodurre.
+- Nessun cambiamento ai collegamenti della v0.5.5. Verificare la resa visiva e il comportamento su desktop e smartphone dopo il deployment.
+
 ## 0.5.5 – Ritorno sperimentale alla scheda Home
 - Dai quattro riquadri Home incorporati in Google Sites, un clic ordinario apre la categoria GitHub con il parametro contestuale ?from=sites prima dell’anchor.
 - Nella pagina autonoma delle proposte con quel parametro, Home e logo tentano di chiudere soltanto la scheda delle proposte. Se rimane aperta, dopo 150 ms naviga verso la Home ufficiale nella stessa scheda.
