@@ -216,3 +216,7 @@ Versione 0.5.4 – sperimentale.
 ## Revisione 0.5.10 – Fondo continuo della Home
 - La variabile --home-intro-bg (#391E25), definita esclusivamente su body[data-page="home"], è condivisa da .welcome-banner e .hero. Il bordeaux globale --burgundy rimane #361f25; altre sezioni e pagine non cambiano.
 - Per il collaudo mobile nel Chrome DevTools dell’utente usare Responsive, dimensioni desiderate e DPR 1: a DPR 2 è stato osservato un dimezzamento del viewport dell’iframe intermedio Google Sites (188 × 305 anziché 375 × 610). Il DPR 1 ha risolto l’anomalia osservata; su smartphone Android reale la Home era correttamente visualizzata. Non introdurre compensazioni CSS nel sito per questa anomalia di emulazione.
+
+## Revisione 0.5.11 – Pulsante GIF compatto su smartphone
+- Sotto 48rem usare .video-toggle.welcome-toggle con specificità superiore allo stile generico del video: altezza minima visiva 32px, font .72rem, padding .3rem .55rem. Estensione verticale del bersaglio di tocco tramite ::after inset:-6px 0, senza modificare il testo o il comportamento.
+- Controllare su smartphone le due etichette (Ferma animazione e Riproduci animazione) e la facilità di tocco; desktop e pulsante del video restano invariati.

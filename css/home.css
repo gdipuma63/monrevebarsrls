@@ -7,7 +7,9 @@ body[data-page="home"]{--home-intro-bg:#391E25}
 .welcome-toggle{font-size:.8rem}
 @media(max-width:47.999rem){
  .welcome-art{aspect-ratio:4/3}
- .welcome-toggle{top:.4rem;right:.4rem;padding:.4rem .65rem}
+ /* Controllo GIF più discreto, con estensione dell'area di tocco a 44px. */
+ .video-toggle.welcome-toggle{top:.65rem;right:.65rem;padding:.3rem .55rem;min-height:32px;font-size:.72rem;line-height:1.25}
+ .video-toggle.welcome-toggle::after{content:"";position:absolute;inset:-6px 0}
 }
 .hero{display:grid;background:var(--home-intro-bg);color:var(--ivory)}
 .hero-copy{display:flex;flex-direction:column;justify-content:center;align-items:flex-start;padding:clamp(2rem,4vw,3rem) var(--gutter);gap:.9rem}

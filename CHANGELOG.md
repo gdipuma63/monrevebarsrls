@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.5.11 – Controllo animazione compatto su smartphone
+- Ridotte soltanto le dimensioni visive del pulsante della GIF sotto 48rem: 32px di altezza minima, carattere .72rem e spaziatura interna ridotta. Pseudo-elemento per estendere l’area di tocco a 44px.
+- Desktop, pulsante del video, colori, animazione e navigazione invariati.
+
 ## 0.5.10 – Uniformità cromatica della Home
 - Banner animato e hero iniziale condividono il fondo #391E25 tramite la variabile locale --home-intro-bg; eliminato lo stacco di colore fra le due sezioni.
 - Restano invariati il bordeaux generale, le altre sezioni, le risorse multimediali, la navigazione e le pagine interne.
