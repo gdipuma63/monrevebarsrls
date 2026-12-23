@@ -255,3 +255,8 @@ Versione 0.5.4 – sperimentale.
 - Per il solo carosello delle proposte rimuovere media-frame dalle slide. Centrare le foto con dimensioni automatiche e limiti 100% per mantenere l'inquadratura originale.
 - Due maschere lineari orizzontale e verticale, unite con mask-composite:intersect, realizzano una sfumatura del 5% per ciascun bordo. Il centro resta opaco e lo sfondo della hero (--burgundy) emerge naturalmente. Fallback senza maschera e senza cornice.
 - Conservare proporzioni dell'area 16:9 desktop e 16:10 smartphone, dissolvenza, controllo e risorse originali. Le altre cornici fotografiche restano invariate.
+
+## Revisione 0.5.20 – Controllo carosello centrato
+- Inserire soltanto le slide nel div .carousel-stage, con area stabile 16:9 desktop e 16:10 smartphone; il div .carousel-controls segue l'area fotografica nel flusso, centrato, con 44 px di altezza minima e 4 px di distanza.
+- Pulsante compatto (28 px minimi, .72rem) con pseudo-elemento che amplia la superficie di tocco a 44 px. La fascia non collassa durante il caricamento (controlli inizialmente invisibili). Nessuna sovrapposizione sulle foto.
+- La maschera delle immagini, controllo automatico e tutte le altre componenti rimangono invariati.

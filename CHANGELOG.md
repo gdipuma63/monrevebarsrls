@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.5.20 – Controllo carosello centrato e compatto
+- Spostato il pulsante Ferma/Riproduci sotto le fotografie, centrato e senza sovrapposizioni. Altezza visiva minima 28 px, area interattiva estesa a 44 px.
+- L'area fotografica conserva proporzioni e fusione della v0.5.19; una fascia di controllo stabile evita variazioni durante la rotazione. JavaScript, immagini e resto del sito invariati.
+
 ## 0.5.19 – Fusione delle fotografie con lo sfondo
 - Rimossa la cornice dorata del solo carosello delle proposte. Sfumatura CSS rettangolare lungo i quattro bordi (5% per lato) per fondere le immagini nel bordeaux circostante; centro nitido, senza ritagli geometrici.
 - Fotografie originali, proporzioni, area stabile, dissolvenza, controllo di pausa, gallerie sottostanti e resto del sito invariati. In assenza di supporto alle maschere CSS rimangono foto senza cornice.
