@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.5.22 – Opzioni di contatto e-mail
+- In Dove siamo il pulsante E-mail apre un pannello con applicazione di posta, Gmail e copia dell’indirizzo; il collegamento mailto rimane come fallback senza JavaScript.
+- Copia con Clipboard API e fallback alla selezione manuale se il browser blocca la copia. Pannello responsive, chiudibile dal pulsante o da Escape.
+- Carosello, mappa, footer e altre pagine invariati.
+
 ## 0.5.21 – Carosello degli ambienti in Dove siamo
 - Sostituita la fotografia fissa con cinque immagini del locale: ingresso, dehors, sala, bancone e vetrina, già presenti nell'archivio. L'ingresso resta la prima foto.
 - Riutilizzati lo stile del carosello delle proposte (css/proposte.css v0.5.20) e lo script esistente (js/proposal-carousel.js v0.5.17): foto intere, bordi sfumati, dissolvenza, rotazione ogni 5 secondi, pulsante compatto sotto al centro, gesto touch e tastiera.

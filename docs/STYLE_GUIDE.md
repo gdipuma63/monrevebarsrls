@@ -265,3 +265,8 @@ Versione 0.5.4 – sperimentale.
 - Riutilizzare in Dove siamo il markup, foglio css/proposte.css?v=0.5.20 e script js/proposal-carousel.js?v=0.5.17 del carosello delle proposte (le regole relative alle categorie restano inapplicate). Evitare duplicazione di CSS e JS; un solo carosello per pagina.
 - Sequenza: ingresso-panoramica.jpg, dehors-panoramica.jpg, panoramica-interno.jpg, bancone-panoramica.jpg, vetrina-bancone.png. L'ingresso è la prima immagine, anche senza JS. Foto centrate e complete, sfumatura 5%, area stabile responsive e pulsante sotto al centro.
 - Conservare indirizzo, indicazioni, mappa su richiesta, contatti, footer e navigazione.
+
+## Revisione 0.5.22 – Opzioni di contatto e-mail
+- Nella sezione contatti di Dove siamo mantenere i tre pulsanti originali; E-mail apre un pannello in linea, fondo avorio e bordo oro antico, con due collegamenti e un campo di sola lettura selezionabile. Su smartphone le opzioni sono impilate.
+- Gmail si apre su richiesta in una nuova scheda e può richiedere autenticazione. Il collegamento mailto resta disponibile anche senza JS. Non inviare messaggi automaticamente.
+- Gestire aria-expanded, hidden, Escape e messaggi accessibili; mostrare conferma di copia solo dopo esito positivo. In caso di blocco della copia, consentire selezione manuale.

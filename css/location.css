@@ -32,3 +32,19 @@
 body[data-page="dove-siamo"] .site-footer .footer-write{display:none}
 body[data-page="dove-siamo"] .site-footer .footer-follow{margin-bottom:0}
 @media(max-width:32rem){.location-contact-actions{grid-template-columns:minmax(0,1fr);max-width:24rem}}
+
+/* Contatto e-mail: scelta esplicita, anche nei browser incorporati. */
+.location-contact-actions [hidden],.email-contact-panel[hidden]{display:none!important}
+.email-contact-panel{max-width:34rem;margin:1rem auto 0;padding:clamp(.85rem,3vw,1.25rem);background:var(--ivory);border:1px solid #9c7943;color:var(--burgundy)}
+.email-contact-panel h3{font-size:clamp(1.35rem,2.4vw,1.65rem);margin-bottom:.85rem;text-align:center}
+.email-contact-options{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.5rem;margin-bottom:1rem}
+.location-contact-actions button.location-button-outline,.email-contact-panel button.location-button-outline{background:transparent;border-radius:0}
+@media (hover:hover){.location-contact-actions button.location-button-outline:hover,.email-contact-panel button.location-button-outline:hover{background:#f8f3e9}}
+.email-contact-panel .button{min-height:44px;padding:.55rem .65rem;font-size:.9rem;white-space:normal}
+.email-contact-panel label{display:block;font-size:.85rem;font-weight:600;margin-bottom:.3rem}
+.email-copy-row{display:flex;flex-wrap:wrap;gap:.5rem}
+.email-copy-row input{flex:1 1 13rem;min-width:0;width:100%;padding:.55rem .65rem;min-height:44px;border:1px solid #9c7943;background:#fffaf0;color:var(--burgundy);font:inherit;border-radius:0;user-select:text}
+.email-copy-row .button{flex:1 1 auto}
+#email-copy-status{font-size:.875rem;overflow-wrap:anywhere}
+#email-copy-status:not(:empty){margin-top:.65rem}
+@media(max-width:32rem){.email-contact-panel{max-width:24rem}.email-contact-options{grid-template-columns:minmax(0,1fr)}.email-copy-row>*{flex-basis:100%}}
