@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.5.15 – Ampliamento archivio fotografico
+- Aggiunte 40 nuove fotografie ottimizzate WebP nelle cinque cartelle tematiche esistenti, senza sovrascrivere risorse. Escluse 20 fotografie già presenti, incluse varianti di ritaglio.
+- Inventario in docs/RISORSE_FOTOGRAFICHE_v0.5.15.md. HTML, CSS, JavaScript, immagini esistenti e navigazione invariati.
+
 ## 0.5.14 – Maggiore evidenza del nome della pagina
 - Prima riga delle tre etichette interne ingrandita in modo responsive (15,2–17,6 px con radice a 16 px); seconda riga invariata (.76rem). Mantenuto il ritorno a capo della v0.5.13.
 - Stile centralizzato in pages.css, con aggiornamento del parametro di cache nelle tre pagine. Home, colori, navigazione e risorse invariati.
