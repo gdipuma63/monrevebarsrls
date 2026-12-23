@@ -206,3 +206,6 @@ Versione 0.5.4 – sperimentale.
 ## Revisione 0.5.7 – Fondo uniforme del benvenuto
 - .welcome-banner usa var(--burgundy) con isolation:isolate. .welcome-art usa filter:contrast(1.09) e mix-blend-mode:lighten per uniformare i pixel scuri dei margini al fondo comune; il contrasto può incidere lievemente sui toni dorati. L'effetto è limitato al banner e vale anche per il fotogramma statico.
 - Non ricolorare la GIF originale né alterare le dimensioni, i controlli o le altre sezioni. Verificare la resa in browser.
+
+## Revisione 0.5.8 – Colore laterale del benvenuto
+- Il fondo dedicato .welcome-banner è #381D24; non modificare --burgundy (#361f25) né le altre sezioni. Fusione e contrasto invariati.

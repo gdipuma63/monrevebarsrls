@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.5.8 – Colore laterale dell'intestazione
+- Impostato #381D24 come fondo del solo banner animato della Home, su indicazione dell'utente.
+- Mantenuti fusione CSS e contrasto della v0.5.7; bordeaux generale, GIF, dimensioni, animazione e navigazione invariati.
+
 ## 0.5.7 – Uniformità del fondo dell'intestazione
 - Banner sul bordeaux comune; fusione CSS lighten e contrasto 1.09, calibrato sui colori del fondo originale per eliminare i raccordi visibili.
 - GIF e fotogramma statico intatti. Nessun cambiamento a dimensioni, animazioni, controlli, hero o navigazione. Collaudo visivo dopo pubblicazione.
